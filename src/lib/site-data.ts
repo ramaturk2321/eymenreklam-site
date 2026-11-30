@@ -9,6 +9,9 @@ export const contact = {
   phoneHref: 'tel:+902163790708',
   mobile: '0545 549 11 62',
   mobileHref: 'tel:+905455491162',
+  // İkinci cep hattı (30 Kas 2026) — yalnız arama, WhatsApp 0545 549 11 62'de kalır
+  mobile2: '0545 549 11 63',
+  mobile2Href: 'tel:+905455491163',
   whatsapp: '905455491162',
   whatsappDisplay: '0545 549 11 62',
   whatsappUrl: 'https://wa.me/905455491162',

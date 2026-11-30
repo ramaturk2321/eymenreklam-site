@@ -55,13 +55,13 @@ const jsonLd = {
       closes: hours.close,
     },
   ],
-  contactPoint: {
+  // İkincil hatlar: ofis sabit hattı + ikinci cep
+  contactPoint: [contact.phoneHref, contact.mobile2Href].map((tel) => ({
     '@type': 'ContactPoint',
-    // İkincil: ofis sabit hattı
-    telephone: contact.phoneHref.replace('tel:', ''),
+    telephone: tel.replace('tel:', ''),
     contactType: 'customer service',
     availableLanguage: YAYINDAKI_DILLER.map((d) => DIL_BILGISI[d].schemaDil),
-  },
+  })),
   image: imageURL.toString(),
   priceRange: '$$',
   areaServed: {
