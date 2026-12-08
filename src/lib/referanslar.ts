@@ -58,8 +58,8 @@ export const sektorler: Sektor[] = [
       },
       {
         ad: 'Tarım Kredi KOOP Market',
-        isler: 'İstanbul şubelerinde yeşil kompozit cephe kaplama, ışıklı kutu harf tabela, yönlendirme ve cam folyo uygulamaları.',
-        olcek: 'İstanbul geneli çok şubeli uygulama',
+        isler: 'İstanbul şubelerinde yeşil kompozit cephe kaplama, ışıklı kutu harf tabela, yönlendirme ve cam folyo uygulamaları; Düzce Akçakoca şubesinde cephe tabelası ve reyon başlıkları.',
+        olcek: 'İstanbul ve Düzce, çok şubeli uygulama',
         href: '/projelerimiz/koop-market-magaza-tabela/',
         hizmetler: ['tabela', 'magaza-reklam', 'folyo-giydirme'],
         oneCikan: true,
@@ -80,8 +80,8 @@ export const sektorler: Sektor[] = [
       },
       {
         ad: 'Civil',
-        isler: 'Bursa Nilüfer, Kars ve Sakarya mağazalarında cephe tabelası, kutu harf ve dekota üzerine UV baskı iç mekân görselleri.',
-        olcek: '3 şehirde mağaza açılışı',
+        isler: 'Bursa Nilüfer, Kars ve Sakarya mağazalarında cephe tabelası, kutu harf ve dekota üzerine UV baskı iç mekân görselleri; Erzurum Serra AVM toteminde logo paneli.',
+        olcek: '4 şehirde mağaza uygulaması',
         href: '/projelerimiz/civil-bursa/',
         hizmetler: ['tabela', 'magaza-reklam', 'uv-baski'],
         oneCikan: true,
@@ -156,7 +156,7 @@ export const sektorler: Sektor[] = [
       },
       {
         ad: 'Tatbak',
-        isler: 'FOODIST 2026 fuarında 40 m² ada stant, Gebze mağazası kutu harf tabela, cam folyo ve iç mekân görselleri, ticari araç giydirme.',
+        isler: 'FOODIST 2026 fuarında 40 m² ada stant; Gebze, Darıca, Kıraç ve Kanarya mağazalarında kutu harf tabela, cam folyo, vitrin giydirme ve iç mekân görselleri; ticari araç giydirme.',
         href: '/projelerimiz/tatbak-foodist-stant/',
         hizmetler: ['sunum-stand', 'tabela', 'folyo-giydirme'],
         oneCikan: true,
@@ -196,6 +196,12 @@ export const sektorler: Sektor[] = [
         isler: 'Ticari araç giydirme.',
         href: '/projelerimiz/arac-giydirme-uygulamalari/',
         hizmetler: ['folyo-giydirme'],
+      },
+      {
+        ad: "Dinçerler Group / Gloria Jean's Coffees",
+        isler: "Dağıtım kamyonlarında kasa giydirme; Gloria Jean's Sakarya Agora AVM mağazasında teras panel baskısı.",
+        href: '/projelerimiz/dincerler-arac-giydirme/',
+        hizmetler: ['folyo-giydirme', 'dijital-baski', 'magaza-reklam'],
       },
     ],
   },
@@ -373,7 +379,7 @@ export const sektorler: Sektor[] = [
       },
       {
         ad: 'Lazios Pizza',
-        isler: 'Işıklı menü panosu ve lightbox tabela.',
+        isler: 'Sultanbeyli şubesinde ışıklı menü panosu ve vitrin arkası lightbox tabelalar.',
         href: '/projelerimiz/lazios/',
         hizmetler: ['tabela', 'magaza-reklam'],
       },
