@@ -31,13 +31,16 @@
   --color-krem-100: #f5f1eb;
   --color-krem-200: #e9e2d8;
 
-  /* Turuncu zemin (1 Eki 2026: #fee2c0 / çizgi #fcc995). 11 Kas 2026: eymen-300 ile 400 arasına koyultuldu.
-     eymen-700/800/900 ve koyu-500/600 bu zeminde 4,5:1 tutsun diye koyultuldu;
-     zemini yine değiştirirsen onları ve zemin-vurgu'yu yeniden hesapla. */
-  --color-zemin: #fca55a;
-  --color-zemin-cizgi: #f98a35;
-  /* Başlık içindeki turuncu vurgu: eymen-600 bu zeminde 1,8:1 kalıyor, bu ton 3,05:1 (büyük yazı sınırı) */
-  --color-zemin-vurgu: #b23a0b;
+  /* Zemin: ANTRASİT (9 Ara 2026, Ramazan Bey). Önceki turuncu zemin: 1 Eki #fee2c0 → 11 Kas #fca55a / çizgi #f98a35.
+     Antrasit zeminde bölüm yazıları açığa çevrilir (aşağıda "Antrasit bölümler" bloğu); kartlar (div.bg-white vb.) açık kalır
+     ve içlerindeki koyu yazı aynen durur. eymen-700/800/900 + koyu-500/600 turuncu zemin için koyultulmuştu, kartlarda
+     (beyaz/krem) hâlâ doğru, dokunma. */
+  --color-zemin: #2a2f35;
+  --color-zemin-cizgi: #3c434b;
+  --color-zemin-yazi: #e8eaed;      /* bölümde sınıfsız (devralınan) metin */
+  --color-zemin-yazi-ikincil: #c3c9d1;
+  /* Başlık içindeki turuncu vurgu ve koyu zeminde turuncu yazı: #fb923c antrasitte ≈5,6:1 */
+  --color-zemin-vurgu: #fb923c;
 
   /* Font */
   --font-sans: 'Poppins', system-ui, -apple-system, sans-serif;
@@ -64,27 +67,89 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Sayfa bölümlerinin açık zeminleri turuncu; kartlar (div.bg-white) beyaz kalır.
-   Katmansız kural Tailwind utility katmanını ezer, !important gerekmez. */
-section.bg-white,
-section.bg-koyu-50,
-section.bg-krem-50,
-section.bg-krem-100 {
+/* ───────── Antrasit zemin (9 Ara 2026, Ramazan Bey) ─────────
+   Gövde zemini antrasit; sayfa içeriği (main) açık yazıyla çizilir. Açık bölümler (section.bg-white/koyu-50/krem-50/krem-100) de antrasit olur.
+   - Kartlar ve kutular (section olmayan; bg-white / bg-koyu-50|100 / bg-krem-50|100 / bg-eymen-50|100) AÇIK kalır, içlerindeki koyu yazı değişmez.
+   - Renkli bloklar (bg-gradient-*, bg-koyu-700…950, bg-eymen-500…900) kendi renginde kalır; içlerinde varsayılan yazı beyaz.
+   - Kural main'e bağlı: blog gibi section kullanmayan sayfalar (header/article) da kapsanır.
+   Katmansız kural Tailwind utility katmanını ezer, !important gerekmez.
+   AÇIK YÜZEY (saydam bg-white/80|90, bg-koyu-50/50|60 dahil; bg-white/15 cam efekti DEĞİL yüzey sayılmaz) ve RENKLİ BLOK listeleri aşağıda birkaç yerde aynı; yeni sınıf eklenirse hepsini birlikte güncelle.
+   Önemli: bölümün kendisi de bg-krem-100 vb. taşır, bu yüzden istisna listesinde `:not(section)` şart (yoksa bölümdeki hiçbir yazı açılmaz).
+   Doğrulama: scratchpad kontrast.mjs (Playwright, tüm yazı/arka plan çiftleri). */
+section:is(.bg-white, .bg-koyu-50, .bg-krem-50, .bg-krem-100, .bg-eymen-50, .bg-eymen-100) {
   background-color: var(--color-zemin);
   border-color: var(--color-zemin-cizgi);
 }
 
-/* Başlıklardaki turuncu vurgu kelimeleri koyu zeminde okunur kalsın */
-h1 span.text-eymen-600,
-h2 span.text-eymen-600 {
-  color: var(--color-zemin-vurgu);
+/* Devralınan renk: düşük öncelikli katmanda, böylece kartlardaki / düğmelerdeki açık sınıflar (text-white vb.) bozulmaz */
+@layer base {
+  main {
+    color: var(--color-zemin-yazi);
+  }
+  main :is([class*="bg-gradient"], .bg-koyu-700, .bg-koyu-800, .bg-koyu-900, .bg-koyu-950, .bg-eymen-500, .bg-eymen-600, .bg-eymen-700, .bg-eymen-800, .bg-eymen-900, .bg-black) {
+    color: #fff;
+  }
+  main :is(.bg-white, .bg-koyu-50, .bg-koyu-100, .bg-krem-50, .bg-krem-100, .bg-eymen-50, .bg-eymen-100, .bg-white\/80, .bg-white\/90, .bg-koyu-50\/50, .bg-koyu-50\/60):not(section) {
+    color: var(--color-koyu-800);
+  }
 }
 
-/* Turuncu düğmeler (eymen-500) bu zeminde 1,4:1 kalıyor: renk aynı, beyaz çerçeveyle ayrılır.
-   Yalnız sayfa gövdesinde (main); üst şerit ve başlık çubuğu değişmez. */
+/* Antrasitte okunmayan koyu yazı sınıfları açığa çevrilir; yalnız açık yüzeylerin ve renkli blokların DIŞINDA */
+main :is(.text-koyu-900, .text-koyu-800):not(:is(.bg-white, .bg-koyu-50, .bg-koyu-100, .bg-krem-50, .bg-krem-100, .bg-eymen-50, .bg-eymen-100, .bg-white\/80, .bg-white\/90, .bg-koyu-50\/50, .bg-koyu-50\/60):not(section), :is(.bg-white, .bg-koyu-50, .bg-koyu-100, .bg-krem-50, .bg-krem-100, .bg-eymen-50, .bg-eymen-100, .bg-white\/80, .bg-white\/90, .bg-koyu-50\/50, .bg-koyu-50\/60):not(section) *, :is([class*="bg-gradient"], .bg-koyu-700, .bg-koyu-800, .bg-koyu-900, .bg-koyu-950, .bg-eymen-500, .bg-eymen-600, .bg-eymen-700, .bg-eymen-800, .bg-eymen-900, .bg-black), :is([class*="bg-gradient"], .bg-koyu-700, .bg-koyu-800, .bg-koyu-900, .bg-koyu-950, .bg-eymen-500, .bg-eymen-600, .bg-eymen-700, .bg-eymen-800, .bg-eymen-900, .bg-black) *) {
+  color: #fff;
+}
+main :is(.text-koyu-700, .text-koyu-600, .text-koyu-500):not(:is(.bg-white, .bg-koyu-50, .bg-koyu-100, .bg-krem-50, .bg-krem-100, .bg-eymen-50, .bg-eymen-100, .bg-white\/80, .bg-white\/90, .bg-koyu-50\/50, .bg-koyu-50\/60):not(section), :is(.bg-white, .bg-koyu-50, .bg-koyu-100, .bg-krem-50, .bg-krem-100, .bg-eymen-50, .bg-eymen-100, .bg-white\/80, .bg-white\/90, .bg-koyu-50\/50, .bg-koyu-50\/60):not(section) *, :is([class*="bg-gradient"], .bg-koyu-700, .bg-koyu-800, .bg-koyu-900, .bg-koyu-950, .bg-eymen-500, .bg-eymen-600, .bg-eymen-700, .bg-eymen-800, .bg-eymen-900, .bg-black), :is([class*="bg-gradient"], .bg-koyu-700, .bg-koyu-800, .bg-koyu-900, .bg-koyu-950, .bg-eymen-500, .bg-eymen-600, .bg-eymen-700, .bg-eymen-800, .bg-eymen-900, .bg-black) *) {
+  color: var(--color-zemin-yazi-ikincil);
+}
+main :is(.text-eymen-600, .text-eymen-700, .text-eymen-800):not(:is(.bg-white, .bg-koyu-50, .bg-koyu-100, .bg-krem-50, .bg-krem-100, .bg-eymen-50, .bg-eymen-100, .bg-white\/80, .bg-white\/90, .bg-koyu-50\/50, .bg-koyu-50\/60):not(section), :is(.bg-white, .bg-koyu-50, .bg-koyu-100, .bg-krem-50, .bg-krem-100, .bg-eymen-50, .bg-eymen-100, .bg-white\/80, .bg-white\/90, .bg-koyu-50\/50, .bg-koyu-50\/60):not(section) *, :is([class*="bg-gradient"], .bg-koyu-700, .bg-koyu-800, .bg-koyu-900, .bg-koyu-950, .bg-eymen-500, .bg-eymen-600, .bg-eymen-700, .bg-eymen-800, .bg-eymen-900, .bg-black), :is([class*="bg-gradient"], .bg-koyu-700, .bg-koyu-800, .bg-koyu-900, .bg-koyu-950, .bg-eymen-500, .bg-eymen-600, .bg-eymen-700, .bg-eymen-800, .bg-eymen-900, .bg-black) *) {
+  color: var(--color-zemin-vurgu);
+}
+/* Koyu yeşil yazılar (WhatsApp bağlantıları vb.) antrasitte açılır */
+main :is(.text-green-600, .text-green-700, .text-green-800):not(:is(.bg-white, .bg-koyu-50, .bg-koyu-100, .bg-krem-50, .bg-krem-100, .bg-eymen-50, .bg-eymen-100, .bg-white\/80, .bg-white\/90, .bg-koyu-50\/50, .bg-koyu-50\/60):not(section), :is(.bg-white, .bg-koyu-50, .bg-koyu-100, .bg-krem-50, .bg-krem-100, .bg-eymen-50, .bg-eymen-100, .bg-white\/80, .bg-white\/90, .bg-koyu-50\/50, .bg-koyu-50\/60):not(section) *, :is([class*="bg-gradient"], .bg-koyu-700, .bg-koyu-800, .bg-koyu-900, .bg-koyu-950, .bg-eymen-500, .bg-eymen-600, .bg-eymen-700, .bg-eymen-800, .bg-eymen-900, .bg-black), :is([class*="bg-gradient"], .bg-koyu-700, .bg-koyu-800, .bg-koyu-900, .bg-koyu-950, .bg-eymen-500, .bg-eymen-600, .bg-eymen-700, .bg-eymen-800, .bg-eymen-900, .bg-black) *) {
+  color: #4ade80;
+}
+/* Üzerine gelince koyulaşan bağlantılar antrasitte açılır */
+main :is([class~="hover:text-eymen-700"], [class~="hover:text-eymen-800"], [class~="hover:text-eymen-600"], [class~="hover:text-koyu-900"], [class~="hover:text-koyu-700"]):hover:not(:is(.bg-white, .bg-koyu-50, .bg-koyu-100, .bg-krem-50, .bg-krem-100, .bg-eymen-50, .bg-eymen-100, .bg-white\/80, .bg-white\/90, .bg-koyu-50\/50, .bg-koyu-50\/60):not(section), :is(.bg-white, .bg-koyu-50, .bg-koyu-100, .bg-krem-50, .bg-krem-100, .bg-eymen-50, .bg-eymen-100, .bg-white\/80, .bg-white\/90, .bg-koyu-50\/50, .bg-koyu-50\/60):not(section) *, :is([class*="bg-gradient"], .bg-koyu-700, .bg-koyu-800, .bg-koyu-900, .bg-koyu-950, .bg-eymen-500, .bg-eymen-600, .bg-eymen-700, .bg-eymen-800, .bg-eymen-900, .bg-black), :is([class*="bg-gradient"], .bg-koyu-700, .bg-koyu-800, .bg-koyu-900, .bg-koyu-950, .bg-eymen-500, .bg-eymen-600, .bg-eymen-700, .bg-eymen-800, .bg-eymen-900, .bg-black) *) {
+  color: #fdba74;
+}
+/* Blog / proje metni (prose): varyant sınıfları (prose-p:text-koyu-600, prose-headings:text-koyu-900 …) token renklerini kullanır;
+   antrasit bağlamda yalnız bu bloğun içinde token'lar ve typography değişkenleri açığa çevrilir. */
+main .prose:not(:is(.bg-white, .bg-koyu-50, .bg-koyu-100, .bg-krem-50, .bg-krem-100, .bg-eymen-50, .bg-eymen-100, .bg-white\/80, .bg-white\/90, .bg-koyu-50\/50, .bg-koyu-50\/60):not(section), :is(.bg-white, .bg-koyu-50, .bg-koyu-100, .bg-krem-50, .bg-krem-100, .bg-eymen-50, .bg-eymen-100, .bg-white\/80, .bg-white\/90, .bg-koyu-50\/50, .bg-koyu-50\/60):not(section) *, :is([class*="bg-gradient"], .bg-koyu-700, .bg-koyu-800, .bg-koyu-900, .bg-koyu-950, .bg-eymen-500, .bg-eymen-600, .bg-eymen-700, .bg-eymen-800, .bg-eymen-900, .bg-black), :is([class*="bg-gradient"], .bg-koyu-700, .bg-koyu-800, .bg-koyu-900, .bg-koyu-950, .bg-eymen-500, .bg-eymen-600, .bg-eymen-700, .bg-eymen-800, .bg-eymen-900, .bg-black) *) {
+  --color-koyu-900: #fff;
+  --color-koyu-800: #fff;
+  --color-koyu-700: var(--color-zemin-yazi-ikincil);
+  --color-koyu-600: var(--color-zemin-yazi-ikincil);
+  --color-eymen-600: var(--color-zemin-vurgu);
+  --tw-prose-body: var(--color-zemin-yazi-ikincil);
+  --tw-prose-headings: #fff;
+  --tw-prose-lead: var(--color-zemin-yazi-ikincil);
+  --tw-prose-links: var(--color-zemin-vurgu);
+  --tw-prose-bold: #fff;
+  --tw-prose-counters: #9ca3af;
+  --tw-prose-bullets: #6b7280;
+  --tw-prose-hr: var(--color-zemin-cizgi);
+  --tw-prose-quotes: #f3f4f6;
+  --tw-prose-quote-borders: var(--color-zemin-cizgi);
+  --tw-prose-captions: #9ca3af;
+  --tw-prose-code: #fff;
+  --tw-prose-pre-code: #e5e7eb;
+  --tw-prose-pre-bg: rgb(0 0 0 / 0.4);
+  --tw-prose-th-borders: #4b5563;
+  --tw-prose-td-borders: var(--color-zemin-cizgi);
+}
+
+/* Fotoğraf üstündeki krem "yıkama" gradyanları (from/via/to-krem-*) antrasit olur; yoksa beyaza çevrilen başlık açık krem üstünde okunmaz.
+   Token'ı yalnız bu elemanda yeniden tanımlamak from/via/to'nun hepsini (opaklık varyantları dahil) çevirir.
+   Açık kartın (ör. ana sayfadaki div.bg-krem-100 yazılım kutusu) İÇİNDEKİ katman krem kalır; kart zaten açık yüzey, yazısı koyu. */
+main [class*="from-krem-"]:not(:is(.bg-white, .bg-koyu-50, .bg-koyu-100, .bg-krem-50, .bg-krem-100, .bg-eymen-50, .bg-eymen-100, .bg-white\/80, .bg-white\/90, .bg-koyu-50\/50, .bg-koyu-50\/60):not(section) *) {
+  --color-krem-100: var(--color-zemin);
+  --color-krem-50: var(--color-zemin);
+}
+
+/* Turuncu düğmeler antrasitte kendiliğinden öne çıkar; eski beyaz halka (turuncu zemin için) kalktı, yalnız yumuşak gölge */
 main a.bg-eymen-500,
 main button.bg-eymen-500 {
-  box-shadow: 0 0 0 2px #fff, 0 6px 16px -6px rgb(124 45 18 / 0.45);
+  box-shadow: 0 6px 16px -6px rgb(0 0 0 / 0.45);
 }
 
 /* Scroll-triggered fade-in animation */
