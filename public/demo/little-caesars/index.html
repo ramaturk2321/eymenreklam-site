@@ -682,6 +682,7 @@ body{background:var(--bg)!important;color:var(--ink)}
 .kg>.card{flex-basis:100%}
 @media (max-width:900px){.sag{width:100%;justify-content:space-between}.ziy{align-items:flex-start}.shn{display:none}}
 @media (max-width:900px){.sadr{display:grid;grid-template-columns:16px minmax(0,1fr);align-items:start}.sadr svg{margin-top:2px}.sadr .hrt{grid-column:2;justify-self:start}.smud{flex-wrap:nowrap;align-items:flex-start}}
+.tabbar{grid-template-columns:repeat(4,minmax(0,1fr))!important}
 </style>
 </head>
 <body>
@@ -722,7 +723,7 @@ const IC={
  belgeler:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 14l3 3 5-6"/></svg>',
  garanti:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>'
 };
-const VIEWS=[['genel','Genel bakış'],['subeler','Şubeler'],['program','Montaj programı'],['harita','Harita'],['belgeler','Teslim ve garanti']];
+const VIEWS=[['genel','Genel bakış'],['subeler','Şubeler'],['harita','Harita'],['belgeler','Teslim ve garanti']];
 IC.program='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M7 14h3M14 14h3M7 18h3"/></svg>';
 const S={v:'genel',st:null,il:'',q:'',eksik:false,sk:'id',sd:1,prev:'genel',id:null,mode:'yan',open:null,tm:''};
 const PH={};
@@ -868,7 +869,7 @@ const ICB='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="c
 function navHtml(){const e=D.filter(eksik).length,cur=S.v==='sube'?S.prev:S.v;return VIEWS.map(([k,t])=>'<button type="button" data-v="'+k+'" class="'+(cur===k?'on':'')+'">'+IC[k]+'<span>'+t+'</span>'+(k==='belgeler'&&e?'<span class="cnt">'+e+'</span>':'')+(k==='subeler'?'<span class="cnt">'+D.length+'</span>':'')+'</button>').join('')}
 function vGenel(){
  const c=cnt(),tot=D.length,mev=D.filter(r=>!r.p).length,e=D.filter(eksik).length,imz=D.filter(r=>r.im).length,pc=Math.round(c[3]/tot*100);
- const stg=[[3,'Takıldı','%'+pc+' tamamlandı','#22C55E'],[2,'Montaja hazır','programa alındı','#60A5FA'],[1,'İmalatta','atölyede üretimde','#F59E0B'],[0,'Sırada','sipariş alındı','#8A7F76']];
+ const stg=[[3,'Takıldı','%'+pc+' tamamlandı','#22C55E'],[2,'Montaja hazır','imalatı bitti','#60A5FA'],[1,'İmalatta','atölyede üretimde','#F59E0B'],[0,'Sırada','sipariş alındı','#8A7F76']];
  let h='<section class="hero" aria-label="Program ilerlemesi"><div class="hero-t"><div><span class="eyebrow">PROGRAM İLERLEMESİ</span><div class="big"><b class="tab">'+c[3]+'</b><span>/ '+tot+' şubede yeni tabela takıldı</span></div></div><div class="pct"><b class="tab">%'+pc+'</b><span>'+mev+' mevcut şube + '+(tot-mev)+' planlanan</span></div></div>';
  h+='<div class="hbar">'+stg.map(([s,,,col])=>'<span style="flex:'+c[s]+';background:'+(s===0?'#4A403A':col)+'"></span>').join('')+'</div>';
  h+='<div class="stg">'+stg.map(([s,l,sub,col])=>'<button type="button" class="stgb" data-st="'+s+'"><span class="l"><i style="background:'+col+'"></i>'+l+'</span><span class="v tab">'+c[s]+'</span><span class="s">'+sub+'</span></button>').join('')+'</div></section>';
@@ -880,7 +881,7 @@ function vGenel(){
   if(ds===TODAY){const ek=[...new Set(J.map(([r])=>r.e))];bug='<button type="button" class="wk-today" data-v="program"><span class="tg">BUGÜN</span><span class="grow"><b>'+ad+'</b><small>'+ek.join(' ve ')+' sahada</small></span><span class="pill-o">Sahada</span></button>'}
   else rows+='<div class="wk-row"><span class="d">'+GK[dt.getDay()]+' '+kisa(ds)+'</span><span class="grow">'+ad+'</span><span class="n">'+J.length+' şube</span></div>'}
  const kz=kayAcik();
- h+='<div class="row2"><section class="card w" aria-label="Bu hafta montaj"><div class="hh"><h2>Bu hafta montaj</h2><span>'+rng(mon,sat)+'</span><button type="button" class="lnk" data-v="program">Programın tamamı →</button></div>'+bug+rows+(kz?'<div class="kz"><b>'+kz+' şube ertelendi</b>· nedenleri ve yeni tarihleri programda</div>':'')+'</section>';
+ h+='<div class="row2">';
  h+='<section class="card" aria-label="Teslim ve garanti"><div class="hh"><h2>Teslim ve garanti</h2></div><div class="tg2"><div style="background:#ECFAF0"><b class="tab" style="color:#15803D">'+imz+'</b><span style="color:#14532D">tutanak imzalı, garanti başladı</span></div><div style="background:#FFF3E3"><b class="tab" style="color:#B45309">'+e+'</b><span style="color:#7C2D12">takıldı, imza bekliyor</span></div></div><p class="lead">Şube yetkilisi tutanağı imzalayınca ekip fotoğrafını yükler; 2 yıl garanti o gün başlar. Kapsam: elektronik aksam (LED, trafo, neon led), normal kullanımda.</p>'+(e?'<button type="button" class="bigbtn" id="goEksik">İmza bekleyen '+e+' şubeyi gör</button>':'')+'</section></div>';
  // son hareketler
  const ev=[];D.forEach(r=>{if(r.im)ev.push([r.im.d,'Tutanak imzalandı',r,3]);if(r.d[3])ev.push([r.d[3],'Tabela takıldı',r,3]);if(r.d[2]&&r.s===2)ev.push([r.d[2],'Montaja hazır',r,2]);if(r.d[1]&&r.s===1)ev.push([r.d[1],'İmalata başlandı',r,1])});
@@ -974,7 +975,7 @@ function vSube(r){
  h+='<div class="kg">';
  if(r.im)h+='<section class="card grn"><span class="k">2 yıl garanti başladı</span><span class="v tab">'+kalan(r.im.d)+' gün kaldı</span><span class="s">'+r.im.d+' → '+end(r.im.d)+' · elektronik aksam (LED, trafo, neon led), normal kullanımda</span><span class="s" style="margin-top:8px">Teslim tutanağı: '+esc(r.im.ad)+' · '+esc(r.im.rol)+'</span></section>';
  else if(tak)h+='<section class="card"><h3>Teslim tutanağı</h3><div class="wait-box"><b>İmza bekleniyor</b>Şube yetkilisi tutanağı imzalayınca ekip fotoğrafını buradan yükler; garanti o gün başlar.<br><label class="btn pri upl" role="button" tabindex="0" style="margin-top:10px">Tutanak fotoğrafı yükle<input type="file" accept="image/*" capture="environment" class="up-doc" hidden></label></div></section>';
- else h+='<section class="card">'+planHtml(r)+'</section>';
+ else h+='<section class="card"><h3>Durum</h3><p class="lead" style="font-size:14px"><b style="color:var(--ink)">'+ST[r.s]+'</b> · yeni tabela '+(r.s===2?'imalattan çıktı, montaja hazır.':r.s===1?'atölyede üretimde.':'sipariş alındı.')+' Garanti, montaj sonrası teslim tutanağının imzasıyla başlar.</p></section>';
  h+='</div>';
  // yapılan işler
  const I=islerOf(r);
@@ -996,13 +997,14 @@ function vSube(r){
 }
 
 function render(){
+ if(S.v!=='sube'&&!VIEWS.find(x=>x[0]===S.v))S.v='genel';
  document.getElementById('nav').innerHTML=navHtml();
  const cur=S.v==='sube'?S.prev:S.v;
  document.getElementById('tabbar').innerHTML=VIEWS.map(([k,t])=>'<button type="button" data-v="'+k+'" class="'+(cur===k?'on':'')+'">'+IC[k]+'<span>'+({belgeler:'Belgeler',program:'Program',genel:'Genel'}[k]||t)+'</span></button>').join('');
  document.getElementById('ttl').textContent=S.v==='sube'?'Şube detayı':VIEWS.find(x=>x[0]===S.v)[1];
  const m=document.getElementById('main');
  if(S.v==='sube'){const r=D.find(x=>x.id===S.id);m.innerHTML=vSube(r);const c=document.getElementById('cmp');if(c){const i=c.querySelector('input');i.addEventListener('input',()=>c.style.setProperty('--p',i.value+'%'))}return}
- m.innerHTML=S.v==='genel'?vGenel():S.v==='program'?vProgram():S.v==='subeler'?vSubeler():S.v==='harita'?vHarita():vBelgeler()+'<div style="height:20px"></div>'+vGaranti();
+ m.innerHTML=S.v==='genel'?vGenel():S.v==='subeler'?vSubeler():S.v==='harita'?vHarita():vBelgeler()+'<div style="height:20px"></div>'+vGaranti();
 }
 function go(v,o){Object.assign(S,{st:null,il:'',eksik:false},o||{});S.v=v;render();window.scrollTo(0,0)}
 function drawer(id){const r=D.find(x=>x.id===+id);if(!r)return;if(S.v!=='sube')S.prev=S.v;S.v='sube';S.id=r.id;S.mode='yan';S.gor=null;S.alan=null;S.foto=null;S.gec=false;S.tek=false;const I=islerOf(r);S.open=I.length?I[0].id:null;render();window.scrollTo(0,0)}
