@@ -180,6 +180,10 @@ dt{color:var(--mut)}dd{margin:0}
 .rkv small{display:block;font-size:13px;color:var(--mut);font-weight:600}
 @media (max-width:900px){.rk thead{display:table-header-group}.rk tbody tr{display:table-row;padding:0;border:0}.rk tbody td{display:table-cell;padding:9px 10px;border-bottom:1px solid var(--line)}.rkbox{flex-wrap:wrap}.rkv{margin-left:0;text-align:left}}
 .vid{display:block;width:min(100%,320px);aspect-ratio:9/16;border-radius:12px;background:#000;margin-top:4px}
+.tc{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;cursor:zoom-in}
+.tc svg{display:block;width:100%;height:auto}
+.tcl{margin:8px 0 0;padding-left:20px;font-size:13px;color:var(--mut)}
+.tcl li{margin:2px 0}
 .tabbar{display:none}
 .hide{display:none !important}
 :focus-visible{outline:2px solid var(--o);outline-offset:2px}
@@ -334,6 +338,7 @@ function drawer(id){
  h+='<div class="steps">'+st.map((t,i)=>'<div class="'+(i<=r.s&&(i<3||r.s===3)&&r.d[i]?'on':'')+'">'+t+'<small class="tab">'+(r.d[i]||'—')+'</small></div>').join('')+'</div>';
  h+='<h3>Şube bilgisi</h3><dl><dt>Adres</dt><dd>'+esc(r.a)+'</dd><dt>Telefon</dt><dd>'+(esc(r.t)||'—')+'</dd><dt>Tabela ölçüsü</dt><dd class="tab">'+r.w+' × 100 cm ('+(r.w/100).toLocaleString('tr-TR')+' m²), ışıklı kutu harf</dd><dt>Montaj ekibi</dt><dd>'+esc(r.e)+'</dd></dl>';
  h+=rkHtml(r);
+ h+=cizimHtml(r);
  if(r.s===3){
   h+='<h3>Önce / sonra</h3><div class="cmp" id="cmp">'+once+'<div class="af">'+sonra+'</div><span class="lb l2">Önce</span><span class="lb l1">Sonra</span><div class="ln"></div><input type="range" min="4" max="96" value="50" aria-label="Önce sonra karşılaştırma"></div>';
   h+='<div class="ph"><button type="button" class="zoom" data-cap="Önce · eski tabela">'+once+'</button><button type="button" class="zoom" data-cap="Sonra · yeni tabela">'+sonra+'</button><button type="button" class="zoom" data-cap="Sonra · cam giydirme"><img alt="Cam giydirme" src="'+EX.cam+'"></button><button type="button" class="zoom" data-cap="Sonra · banko giydirme"><img alt="Banko giydirme" src="'+EX.banko+'"></button>'+ph+'<label class="add" role="button" tabindex="0">＋ Fotoğraf ekle<input type="file" accept="image/*" capture="environment" class="up-ph" hidden></label></div>';
@@ -357,6 +362,43 @@ function rkHtml(r){
  if(!r.rk)return '<h3>Mağazadaki reklam alanları</h3><p style="color:var(--mut);font-size:14px;margin:0">Keşifte tüm reklam alanları ölçülüp buraya eklenir.</p>';
  let t=0,a=0;const rows=r.rk.l.map(x=>{const m=x[2]*x[3]/1e4*x[4];t+=m;a+=x[4];const src=x[6]==='cephe'?SON:RKF[x[6]];return '<tr><td><div class="rkc"><button type="button" class="zoom rkt" data-cap="'+esc(x[0])+'"><img alt="'+esc(x[0])+'" src="'+src+'" loading="lazy"></button><div><b>'+esc(x[0])+'</b><span class="rkn">'+esc(x[1])+' · '+esc(x[5])+'</span></div></div></td><td class="tab">'+x[2]+' × '+x[3]+(x[4]>1?' <span class="rkn" style="display:inline">× '+x[4]+'</span>':'')+'</td><td class="tab" style="text-align:right">'+m.toLocaleString('tr-TR',{maximumFractionDigits:2})+'</td></tr>'}).join('');
  return '<h3>Mağazadaki reklam alanları</h3><div class="rk"><div class="rkh"><span>Keşifte ölçüldü · '+r.rk.d+'</span><b class="tab">'+a+' alan · '+t.toLocaleString('tr-TR',{maximumFractionDigits:1})+' m²</b></div><table><thead><tr><th>Alan</th><th>Ölçü (cm)</th><th style="text-align:right">m²</th></tr></thead><tbody>'+rows+'</tbody></table></div><p class="note">Ölçüler, ileride yapılacak her yenileme ve kampanya işinde yeniden ölçüme gerek kalmadan kullanılır.</p>';
+}
+function cizimHtml(r){
+ const W=r.w,H=100,L=100,M=15,ax=L+M,avail=W-L-2*M;
+ const cv=document.createElement('canvas').getContext('2d');cv.font='bold 100px Georgia, "Times New Roman", serif';
+ const opts=[['Little Caesars Pizza'],['Little Caesars','Pizza'],['Little','Caesars','Pizza']].map(ls=>{const k=Math.max(...ls.map(t=>cv.measureText(t).width/100));return {ls,f:Math.min(avail/k,(H-14)/(ls.length*0.98),46)}});
+ const best=opts.reduce((a,b)=>b.f>a.f*1.08?b:a);let lines=best.ls,f=best.f;
+ f=Math.floor(f);const cap=Math.round(f*0.7);
+ const ink='#2B3036',dim='#5B6470',o='#F37034';
+ let g='';
+ // derz ızgara + neon hatlar
+ for(let y=2;y+12<=H;y+=16){g+='<rect x="'+L+'" y="'+y+'" width="'+(W-L)+'" height="12" fill="#3F454C"/>';if(y+14<H)g+='<line x1="'+L+'" y1="'+(y+13)+'" x2="'+W+'" y2="'+(y+13)+'" stroke="'+o+'" stroke-width="0.9"/>'}
+ g+='<rect x="0" y="0" width="'+W+'" height="'+H+'" fill="none" stroke="'+ink+'" stroke-width="0.8"/>';
+ // logo kutusu
+ g+='<rect x="0" y="0" width="'+L+'" height="'+H+'" fill="'+o+'" stroke="'+ink+'" stroke-width="0.8"/><rect x="14" y="10" width="72" height="80" rx="6" fill="#fff" stroke="'+ink+'" stroke-width="0.5"/><text x="50" y="47" text-anchor="middle" font-size="8" font-family="Arial" fill="'+ink+'">Karakter</text><text x="50" y="58" text-anchor="middle" font-size="8" font-family="Arial" fill="'+ink+'">logosu</text>';
+ // kutu harfler
+ const lh=f*1.02,ty=lines.length===1?H/2+cap/2:H/2-lh/2+cap/2+ (lh-cap)*0.0;
+ lines.forEach((t,i)=>{const y=lines.length===1?ty:(H/2-(lh*(lines.length-1))/2)+i*lh+cap/2;g+='<text x="'+(ax+avail/2)+'" y="'+y.toFixed(1)+'" text-anchor="middle" font-family="Georgia, \'Times New Roman\', serif" font-weight="700" font-size="'+f+'" fill="'+o+'" stroke="#7A2E0B" stroke-width="0.35">'+t+'</text>'});
+ // ölçü çizgileri
+ const ar=(x,y)=>'<path d="M'+x+' '+y+'" />';
+ const dimH=(x1,x2,y,t)=>'<line x1="'+x1+'" y1="'+y+'" x2="'+x2+'" y2="'+y+'" stroke="'+dim+'" stroke-width="0.4" marker-start="url(#ok)" marker-end="url(#ok)"/><line x1="'+x1+'" y1="'+(y-5)+'" x2="'+x1+'" y2="'+(y+2)+'" stroke="'+dim+'" stroke-width="0.3"/><line x1="'+x2+'" y1="'+(y-5)+'" x2="'+x2+'" y2="'+(y+2)+'" stroke="'+dim+'" stroke-width="0.3"/><text x="'+((x1+x2)/2)+'" y="'+(y-2)+'" text-anchor="middle" font-size="6.5" font-family="Arial" fill="'+ink+'">'+t+'</text>';
+ const dimV=(y1,y2,x,t,left)=>'<line x1="'+x+'" y1="'+y1+'" x2="'+x+'" y2="'+y2+'" stroke="'+dim+'" stroke-width="0.4" marker-start="url(#ok)" marker-end="url(#ok)"/><text x="'+(x+(left?-3:3))+'" y="'+((y1+y2)/2+2)+'" text-anchor="'+(left?'end':'start')+'" font-size="6.5" font-family="Arial" fill="'+ink+'">'+t+'</text>';
+ let d='';
+ d+=dimH(0,L,H+10,L+' cm')+dimH(L,W,H+10,(W-L)+' cm')+dimH(0,W,H+24,W+' cm');
+ d+=dimV(0,H,W+8,H+' cm',false);
+ d+='<line x1="'+W+'" y1="0" x2="'+(W+10)+'" y2="0" stroke="'+dim+'" stroke-width="0.3"/><line x1="'+W+'" y1="'+H+'" x2="'+(W+10)+'" y2="'+H+'" stroke="'+dim+'" stroke-width="0.3"/>';
+ const capTop=(lines.length===1?ty:(H/2-(lh*(lines.length-1))/2)+cap/2)-cap;
+ d+=dimV(capTop,capTop+cap,ax-3,'',true)+'<text x="'+(ax-3)+'" y="-4" text-anchor="middle" font-size="6" font-family="Arial" font-weight="700" fill="'+ink+'">harf '+cap+' cm</text><line x1="'+(ax-3)+'" y1="-2" x2="'+(ax-3)+'" y2="'+capTop+'" stroke="'+dim+'" stroke-width="0.25" stroke-dasharray="1.5 1.5"/>';
+ // numaralı açıklamalar
+ const no=(n,x,y,tx,ty2)=>'<line x1="'+x+'" y1="'+y+'" x2="'+tx+'" y2="'+ty2+'" stroke="'+ink+'" stroke-width="0.3"/><circle cx="'+tx+'" cy="'+ty2+'" r="4" fill="#fff" stroke="'+ink+'" stroke-width="0.4"/><text x="'+tx+'" y="'+(ty2+2.3)+'" text-anchor="middle" font-size="5.5" font-family="Arial" font-weight="700" fill="'+ink+'">'+n+'</text>';
+ d+=no(1,W-10,8,W-6,-12)+no(2,W-24,15,W-26,-12)+no(3,ax+avail*0.6,H/2,ax+avail*0.6,-12)+no(4,30,20,20,-12);
+ // ölçek çubuğu
+ d+='<g transform="translate(0,'+(H+36)+')"><rect x="0" y="0" width="50" height="3" fill="'+ink+'"/><rect x="50" y="0" width="50" height="3" fill="#fff" stroke="'+ink+'" stroke-width="0.4"/><text x="0" y="10" font-size="5.5" font-family="Arial" fill="'+ink+'">0</text><text x="50" y="10" text-anchor="middle" font-size="5.5" font-family="Arial" fill="'+ink+'">50</text><text x="100" y="10" text-anchor="middle" font-size="5.5" font-family="Arial" fill="'+ink+'">100 cm</text></g>';
+ const VW=W+60,VH=H+70;
+ const sc=[10,15,20,25,30,40,50].find(s=>VW*10/s<=277)||50;
+ d+='<text x="'+W+'" y="'+(H+44)+'" text-anchor="end" font-size="6" font-family="Arial" fill="'+ink+'">'+esc(r.n)+' · '+W+' × '+H+' cm · ölçek 1:'+sc+' (A4 yatay)</text>';
+ const svg='<svg viewBox="-24 -22 '+VW+' '+VH+'" xmlns="http://www.w3.org/2000/svg" style="background:#fff"><defs><marker id="ok" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6 z" fill="'+dim+'"/></marker></defs>'+g+d+'</svg>';
+ return '<h3>Teknik çizim</h3><button type="button" class="zoom tc" data-cap="Teknik çizim · '+esc(r.n)+'">'+svg+'</button><ol class="tcl"><li>Kompozit derz ızgara, antrasit; kutu profil taşıyıcı</li><li>Turuncu neon led hat (derz aralarında)</li><li>Kutu harf: turuncu pleksi yüz, antrasit boyalı yan, led aydınlatma</li><li>Logo kutusu: beyaz pleksi üzeri folyo karakter, arkası turuncu pleksi, ışıklı</li></ol><p class="note">Çizim şubenin keşif ölçüsüne göre otomatik ölçeklenir.</p>';
 }
 function closeDr(){document.getElementById('drawer').classList.remove('on');document.body.style.overflow=''}
 function lb(btn){document.getElementById('lbim').innerHTML=btn.querySelector('svg,img').outerHTML;document.getElementById('lb').classList.add('on');document.getElementById('lbx').focus()}
