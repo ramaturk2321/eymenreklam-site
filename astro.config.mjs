@@ -19,6 +19,7 @@ export default defineConfig({
       customPages: [
         'https://www.eymenreklam.com.tr/statik-hesap/',
         'https://www.eymenreklam.com.tr/statik-hesap/yonlendirme/',
+        'https://www.eymenreklam.com.tr/statik-hesap/okunurluk/',
       ],
     }),
     compress({
