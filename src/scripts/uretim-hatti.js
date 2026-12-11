@@ -905,11 +905,11 @@
     s.fade = 1 - clamp(t / UV.fade, 0, 1); return s;
   }
   def({
-    name: T("UV Baskı · 4×2 m flatbed"), short: T("UV"), link: L("/hizmetlerimiz/uv-baski/"), linkText: T("UV baskı →"),
+    name: T("UV Baskı · 3×2 m flatbed"), short: T("UV"), link: L("/hizmetlerimiz/uv-baski/"), linkText: T("UV baskı →"),
     desc: T("Cam, ahşap, metal, pleksi ve kompozite doğrudan baskı. Mürekkep UV ışıkla anında kürlenir; gerekirse beyaz altbaskı ve vernik eklenir."),
     total: UV.total, stillT: UV.pre + UV.N * (UV.pass + UV.step) + UV.park + 0.8,
     build(g) {
-      g.innerHTML = signSvg(this.no, T("UV BASKI · 4×2 m")) + `
+      g.innerHTML = signSvg(this.no, T("UV BASKI · 3×2 m")) + `
         <rect x="40" y="488" width="262" height="60" fill="url(#gSteel)"/><rect x="40" y="520" width="262" height="6" fill="#334155"/>
         <rect x="56" y="496" width="70" height="18" rx="2" fill="#0b1220"/><rect x="61" y="501" width="10" height="8" fill="#22d3ee"/><rect x="73" y="501" width="10" height="8" fill="#e879f9"/><rect x="85" y="501" width="10" height="8" fill="#facc15"/><rect x="97" y="501" width="10" height="8" fill="#0f172a" stroke="#475569"/><rect x="109" y="501" width="10" height="8" fill="#f8fafc"/>
         <circle cx="290" cy="505" r="3" fill="#4ade80" class="blink"/><rect x="48" y="548" width="12" height="13" fill="#64748b"/><rect x="282" y="548" width="12" height="13" fill="#64748b"/>

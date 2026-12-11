@@ -22,7 +22,7 @@
       "2 adet 320 cm Branda Baskı Makinası",
       "1 adet 320 cm Bez Baskı Makinası",
       "1 adet 160 cm Mimaki Baskı Makinası",
-      "1 adet 4x2 m UV Baskı Makinesi",
+      "1 adet 3x2 m UV Baskı Makinesi",
       "1 adet Lazer Kesim Makinesi",
       "1 adet 180 cm Laminasyon Makinesi",
       "2 adet PVC Kesim Makinesi",
@@ -55,7 +55,7 @@
   "sectors": ["Perakende & AVM", "Sağlık & Hastane", "Eğitim & Kamu", "Sanayi & Fabrika", "Banka & Finans", "Hukuk Büroları", "Turizm & Otelcilik", "Pazarlama & Reklam", "Medya & Yayın", "Organizasyon & Etkinlik"],
   "faq": [
     { "q": "Maksimum baskı boyutu nedir?", "a": "Tek parça olarak 320 cm genişliğinde baskı yapabiliyoruz, uzunluk sınırsızdır. Daha büyük boyutlar birleştirme tekniği ile mümkündür." },
-    { "q": "Hangi baskı makineleri kullanılıyor?", "a": "Tesisimizde 2 adet 320 cm branda baskı, 1 adet 320 cm bez baskı, 1 adet 160 cm Mimaki ve 1 adet 4x2 m UV baskı makinemiz bulunmaktadır. Sonlandırma için lazer kesim, 180 cm laminasyon, 2 adet PVC kesim ve selefon makinelerimiz vardır. Toplam 10 profesyonel makine ile günlük 1500 m² üretim kapasitesi mevcuttur." },
+    { "q": "Hangi baskı makineleri kullanılıyor?", "a": "Tesisimizde 2 adet 320 cm branda baskı, 1 adet 320 cm bez baskı, 1 adet 160 cm Mimaki ve 1 adet 3x2 m UV baskı makinemiz bulunmaktadır. Sonlandırma için lazer kesim, 180 cm laminasyon, 2 adet PVC kesim ve selefon makinelerimiz vardır. Toplam 10 profesyonel makine ile günlük 1500 m² üretim kapasitesi mevcuttur." },
     { "q": "Dijital baskı ve kurşun baskı farkı nedir?", "a": "Dijital baskıda kalıp hazırlık maliyeti yoktur, küçük partilerde ekonomiktir ve hızlıdır. Kurşun baskı yüksek baskı sayılarında (5000+) daha uygun hale gelir ve farklı kağıt türlerine baskı yapabilir." },
     { "q": "Renk doğruluğu ne kadar garantili?", "a": "Pantone renk eşleştirmesi yapıyor, CMYK renk profili ayarlaması sağlıyoruz. Test baskı önerilir ve ek ücretle yapılabilir." },
     { "q": "Hangi kağıt türleri kullanılıyor?", "a": "Renkli kağıt (90-350 gr), mat kağıt, parlak kağıt, kraft kağıt, eko kağıt gibi çeşitli seçenekler sunuyoruz. Özel kağıt istiyorsanız getirtebiliriz." },

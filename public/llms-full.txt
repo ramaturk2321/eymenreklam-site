@@ -99,7 +99,7 @@ SwissQprint teknolojisi ile 1440 DPI çözünürlükte UV baskı.
 - Foreks (PVC köpük levha)
 
 Teknik özellikler:
-- Maksimum baskı alanı: 250 x 130 cm (tek parça)
+- Maksimum baskı alanı: 3x2 m (tek parça)
 - Çözünürlük: 1440 DPI
 - Beyaz mürekkep desteği (şeffaf ve koyu yüzeyler için)
 - Vernik baskı (parlak / mat efekt)

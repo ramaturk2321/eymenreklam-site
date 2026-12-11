@@ -2,12 +2,12 @@
   "title": "UV Baskı",
   "seoTitle": "UV Baskı Hizmeti Pendik İstanbul",
   "heroTitle": "UV Baskı: Cam, Ahşap, Metal ve Pleksi Yüzeylere Doğrudan Baskı",
-  "description": "Cam, metal, ahşap, pleksi ve kompozite 4x2 m flatbed ile UV baskı. Pendik'teki tesisimizden Anadolu Yakası ve tüm İstanbul'a; kesim ve montaj dâhil.",
-  "heroDesc": "Pendik'teki tesisimizde 4x2 m SwissQprint UV flatbed makinemizle cam, metal, ahşap, pleksi, kompozit, foreks ve PVC yüzeylere doğrudan baskı yapıyoruz. Beyaz altbaskı ve vernik katmanı, lazer ve CNC kesim, gerekirse yerinde montaj aynı çatı altında. Zincir mağaza, fabrika ve kurumsal projelerde numune onayından binlerce adetlik seri üretime kadar İstanbul Anadolu Yakası'nın tamamına hizmet veriyoruz.",
+  "description": "Cam, metal, ahşap, pleksi ve kompozite 3x2 m flatbed ile UV baskı. Pendik'teki tesisimizden Anadolu Yakası ve tüm İstanbul'a; kesim ve montaj dâhil.",
+  "heroDesc": "Pendik'teki tesisimizde 3x2 m SwissQprint UV flatbed makinemizle cam, metal, ahşap, pleksi, kompozit, foreks ve PVC yüzeylere doğrudan baskı yapıyoruz. Beyaz altbaskı ve vernik katmanı, lazer ve CNC kesim, gerekirse yerinde montaj aynı çatı altında. Zincir mağaza, fabrika ve kurumsal projelerde numune onayından binlerce adetlik seri üretime kadar İstanbul Anadolu Yakası'nın tamamına hizmet veriyoruz.",
   "heroImage": "/images/urunler/uv-flatbed-1.webp",
   "order": 2,
   "listIcon": "🖨️",
-  "listDesc": "4x2 m SwissQprint UV flatbed ile cam, metal, ahşap, pleksi ve kompozit yüzeylere doğrudan yüksek çözünürlüklü baskı. Kesim ve montaj dâhil.",
+  "listDesc": "3x2 m SwissQprint UV flatbed ile cam, metal, ahşap, pleksi ve kompozit yüzeylere doğrudan yüksek çözünürlüklü baskı. Kesim ve montaj dâhil.",
   "listFeatures": [
     "Cam Baskı",
     "Metal Baskı",
@@ -17,10 +17,10 @@
   "listImage": "/images/uv-baski.webp",
   "facility": {
     "title": "UV Baskıyı Kendi Tesisimizde Yapıyoruz",
-    "description": "UV baskıyı dışarıya fason vermiyoruz. Pendik'teki üretim tesisimizde 4x2 m UV flatbed makinemiz, lazer ve PVC kesim hattımız ve laminasyon makinemizle baskıdan kesime kadar her adım kendi ekibimizin elinden çıkıyor. Bu sayede renk, termin ve fiyatı biz kontrol ediyoruz; acil işlerde aynı gün üretime girebiliyoruz.",
+    "description": "UV baskıyı dışarıya fason vermiyoruz. Pendik'teki üretim tesisimizde 3x2 m UV flatbed makinemiz, lazer ve PVC kesim hattımız ve laminasyon makinemizle baskıdan kesime kadar her adım kendi ekibimizin elinden çıkıyor. Bu sayede renk, termin ve fiyatı biz kontrol ediyoruz; acil işlerde aynı gün üretime girebiliyoruz.",
     "stats": [
       {
-        "value": "4x2 m",
+        "value": "3x2 m",
         "label": "UV Flatbed Baskı Alanı"
       },
       {
@@ -37,7 +37,7 @@
       }
     ],
     "machines": [
-      "1 adet 4x2 m SwissQprint UV Flatbed Baskı Makinesi",
+      "1 adet 3x2 m SwissQprint UV Flatbed Baskı Makinesi",
       "1 adet Lazer Kesim Makinesi",
       "2 adet PVC / Folyo Kesim Makinesi",
       "1 adet 180 cm Laminasyon Makinesi",
@@ -156,7 +156,7 @@
     },
     {
       "src": "/images/projeler/uv-baski-03.webp",
-      "alt": "4x2 m UV flatbed masasında levha baskısı",
+      "alt": "3x2 m UV flatbed masasında levha baskısı",
       "href": "/projelerimiz/flatbed-uv-uretim/"
     },
     {

@@ -12,7 +12,7 @@ published: true
 
 **UV baskı nedir?** UV baskı, mürekkebin yüzeye aktarıldıktan hemen sonra ultraviyole ışıkla saniyeler içinde sertleştirildiği (kürlendiği) dijital baskı yöntemidir. Bu sayede cam, ahşap, metal, pleksi ve kompozit gibi sert yüzeylere doğrudan baskı yapılabilir. Baskı kurumayı beklemeden işlenir ve dış mekânda doğru malzemeyle 5–7 yıl rengini korur.
 
-Pendik'teki tesisimizde 4×2 m flatbed makinemizle [UV baskı hizmeti](/hizmetlerimiz/uv-baski/) veriyoruz. Bu yazıda yöntemin nasıl çalıştığını, nerelerde kullanıldığını ve diğer baskı yöntemlerinden farkını anlatıyoruz.
+Pendik'teki tesisimizde 3×2 m flatbed makinemizle [UV baskı hizmeti](/hizmetlerimiz/uv-baski/) veriyoruz. Bu yazıda yöntemin nasıl çalıştığını, nerelerde kullanıldığını ve diğer baskı yöntemlerinden farkını anlatıyoruz.
 
 ## UV Baskı Nasıl Çalışır?
 

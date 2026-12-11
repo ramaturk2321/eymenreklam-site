@@ -269,12 +269,12 @@ export const ATOLYE_SOZLUK: Record<'en' | 'ar', Record<string, string>> = {
     "Malzeme": "Material",
 
     // ---- UV baskı ----
-    "UV Baskı · 4×2 m flatbed": "UV Printing · 4×2 m flatbed",
+    "UV Baskı · 3×2 m flatbed": "UV Printing · 3×2 m flatbed",
     "UV": "UV",
     "UV baskı →": "UV printing →",
     "Cam, ahşap, metal, pleksi ve kompozite doğrudan baskı. Mürekkep UV ışıkla anında kürlenir; gerekirse beyaz altbaskı ve vernik eklenir.":
       "Direct printing on glass, wood, metal, acrylic and composite. The ink cures instantly under UV light; a white underbase and varnish are added when needed.",
-    "UV BASKI · 4×2 m": "UV PRINT · 4×2 m",
+    "UV BASKI · 3×2 m": "UV PRINT · 3×2 m",
     "Pleksi afiş": "Acrylic poster",
     "UV BASKI": "UV PRINT",
     "cam · ahşap · metal · pleksi": "glass · wood · metal · acrylic",
@@ -720,12 +720,12 @@ export const ATOLYE_SOZLUK: Record<'en' | 'ar', Record<string, string>> = {
     "Malzeme": "المادة",
 
     // ---- UV baskı ----
-    "UV Baskı · 4×2 m flatbed": "طباعة UV · طاولة مسطحة 4×2 م",
+    "UV Baskı · 3×2 m flatbed": "طباعة UV · طاولة مسطحة 3×2 م",
     "UV": "UV",
     "UV baskı →": "طباعة UV ←",
     "Cam, ahşap, metal, pleksi ve kompozite doğrudan baskı. Mürekkep UV ışıkla anında kürlenir; gerekirse beyaz altbaskı ve vernik eklenir.":
       "طباعة مباشرة على الزجاج والخشب والمعدن والأكريليك والكومبوزيت. يجف الحبر فورًا بالأشعة فوق البنفسجية، وتُضاف طبقة بيضاء أساسية وورنيش عند الحاجة.",
-    "UV BASKI · 4×2 m": "⁧طباعة UV · 4×2 م⁩",
+    "UV BASKI · 3×2 m": "⁧طباعة UV · 3×2 م⁩",
     "Pleksi afiş": "ملصق أكريليك",
     "UV BASKI": "⁧طباعة UV⁩",
     "cam · ahşap · metal · pleksi": "زجاج · خشب · معدن · أكريليك",
