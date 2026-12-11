@@ -1,0 +1,2 @@
+:HL["/statik-hesap/_next/static/chunks/0a19b0183d8a3620.css","style"]
+0:{"buildId":"I2pCfsENKVpPzR80hVhJC","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"okunurluk","paramType":null,"paramKey":"okunurluk","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
