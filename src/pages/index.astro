@@ -20,18 +20,18 @@ const categories = [
       { img: '/images/urunler/ofis-tabela-1.webp', title: 'Ofis Tabelası', href: '/urunlerimiz/ofis-tabelasi/' },
       { img: '/images/urunler/fener-tabela-1.webp', title: 'Fener Tabela', href: '/urunlerimiz/fener-tabela/' },
       { img: '/images/urunler/vinil-tabela-2.webp', title: 'Vinil Tabela', href: '/urunlerimiz/vinil-tabela/' },
+      { img: '/images/projeler/koop-market-magaza-1.webp', title: 'Tarım Kredi KOOP Market – Cephe Tabelası', href: '/projelerimiz/koop-market-magaza-tabela/', proje: true },
+      { img: '/images/projeler/camlibel-esentepe-1.webp', title: 'Çamlıbel Kartal Esentepe – Işıklı Cephe Tabelası', href: '/projelerimiz/camlibel-kartal-esentepe/', proje: true },
+      { img: '/images/projeler/civil-erzurum-serra-avm-1.webp', title: 'Civil Erzurum Serra AVM – Totem Logo Paneli', href: '/projelerimiz/civil-erzurum-serra-avm/', proje: true },
+      { img: '/images/projeler/tatbak-gebze-magaza-1.webp', title: 'Tatbak Gebze – Mağaza Cephe Tabelası', href: '/projelerimiz/tatbak-gebze-magaza/', proje: true },
+      { img: '/images/projeler/kiler-gyo-referans-pendik-1.webp', title: 'Kiler GYO Referans Pendik – Satış Ofisi Cephe', href: '/projelerimiz/kiler-gyo-referans-pendik/', proje: true },
       { img: '/images/projeler/meydan-avm-1.webp', title: 'Meydan AVM – Cephe Tabelası', href: '/projelerimiz/meydan-avm/', proje: true },
       { img: '/images/projeler/turk-seker-1.webp', title: 'Türk Şeker – Cephe Tabelası', href: '/projelerimiz/turk-seker/', proje: true },
-      { img: '/images/projeler/bg-film-1.webp', title: 'BG Film – Kutu Harf Tabela', href: '/projelerimiz/bg-film/', proje: true },
-      { img: '/images/projeler/unkar-totem-1.webp', title: 'Unkar – Totem Tabela', href: '/projelerimiz/unkar-totem/', proje: true },
-      { img: '/images/projeler/kiler-gyo-referans-pendik-1.webp', title: 'Kiler GYO Referans Pendik – Satış Ofisi Cephe', href: '/projelerimiz/kiler-gyo-referans-pendik/', proje: true },
-      { img: '/images/projeler/pawco-kozzy-avm-1.webp', title: 'PAWCO Kozzy AVM – Pleksi Kutu Harf', href: '/projelerimiz/pawco-kozzy-avm/', proje: true },
-      { img: '/images/projeler/koop-market-magaza-1.webp', title: 'Tarım Kredi KOOP Market – Cephe Tabelası', href: '/projelerimiz/koop-market-magaza-tabela/', proje: true },
-      { img: '/images/projeler/tatbak-gebze-magaza-1.webp', title: 'Tatbak Gebze – Mağaza Cephe Tabelası', href: '/projelerimiz/tatbak-gebze-magaza/', proje: true },
-      { img: '/images/projeler/camlibel-esentepe-1.webp', title: 'Çamlıbel Kartal Esentepe – Işıklı Cephe Tabelası', href: '/projelerimiz/camlibel-kartal-esentepe/', proje: true },
-      { img: '/images/projeler/fuzul-derince-1.webp', title: 'Fuzul Derince Şubesi – Cephe Tabelası', href: '/projelerimiz/fuzul-derince-sube/', proje: true },
       { img: '/images/projeler/tatbak-kirac-magaza-1.webp', title: 'Tatbak Kıraç – Işıklı Kutu Harf Tabela', href: '/projelerimiz/tatbak-kirac-magaza/', proje: true },
-      { img: '/images/projeler/civil-erzurum-serra-avm-1.webp', title: 'Civil Erzurum Serra AVM – Totem Logo Paneli', href: '/projelerimiz/civil-erzurum-serra-avm/', proje: true },
+      { img: '/images/projeler/fuzul-derince-1.webp', title: 'Fuzul Derince Şubesi – Cephe Tabelası', href: '/projelerimiz/fuzul-derince-sube/', proje: true },
+      { img: '/images/projeler/pawco-kozzy-avm-1.webp', title: 'PAWCO Kozzy AVM – Pleksi Kutu Harf', href: '/projelerimiz/pawco-kozzy-avm/', proje: true },
+      { img: '/images/projeler/unkar-totem-1.webp', title: 'Unkar – Totem Tabela', href: '/projelerimiz/unkar-totem/', proje: true },
+      { img: '/images/projeler/bg-film-1.webp', title: 'BG Film – Kutu Harf Tabela', href: '/projelerimiz/bg-film/', proje: true },
     ]
   },
   {
@@ -336,7 +336,8 @@ for (const cat of categories) {
           ]}
           data-panel={cat.id}
         >
-          {cat.products.map(product => (
+          {/* 12 Ara 2026: gerçek kurumsal işler (proje rozetli) önce, genel ürün kartları sonra */}
+          {[...cat.products].sort((a, b) => Number(!!b.proje) - Number(!!a.proje)).map(product => (
             <a href={product.href} class="group block">
               <div class="relative rounded-xl overflow-hidden bg-koyu-100 aspect-[4/3]">
                 <img
