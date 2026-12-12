@@ -15,4 +15,4 @@ date: "2023-12-15"
 order: 12
 ---
 
-Som Kağıt ofis binası için duvar giydirme ve 3D kutu harf tabela uygulaması gerçekleştirdik. Kurumsal kimliğe uygun gökyüzü temalı duvar grafiği ve ışıklı logo tasarımıyla modern bir ofis girişi oluşturduk.
+Som Kağıt ofis binasında duvar giydirme ve 3D kutu harf tabela uyguladık. Girişteki duvar grafiği gökyüzü temalı, logo ışıklı; ikisi de kurumsal kimliğe göre hazırlandı.

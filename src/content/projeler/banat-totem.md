@@ -12,4 +12,4 @@ date: "2024-02-10"
 order: 13
 ---
 
-Banat Ambalaj Plastik San. A.Ş. fabrika girişi için totem tabela tasarımı ve uygulaması gerçekleştirdik. Kurumsal yeşil renkte, modern ve şık bir giriş tabelası.
+Banat Ambalaj Plastik San. A.Ş.'nin fabrika girişindeki totem tabelayı tasarladık ve uyguladık. Totem kurumsal yeşil renkte.

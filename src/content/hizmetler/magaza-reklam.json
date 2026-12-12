@@ -10,7 +10,7 @@
   "listImage": "/images/urunler/hakmar-avm-1.webp",
   "features": [
     { "icon": "🎨", "title": "Konsept ve Mağaza Tasarımı", "desc": "Markanızın kimliğine uygun mağaza konsepti: renk, tipografi, malzeme ve görsel hiyerarşi tek dilde kurgulanır." },
-    { "icon": "🪟", "title": "Vitrin Tasarımı", "desc": "Dikkat çeken, satış odaklı vitrin düzenlemesi. Sezon ve kampanya değişimlerinde hızlı yenileme." },
+    { "icon": "🪟", "title": "Vitrin Tasarımı", "desc": "Satış odaklı vitrin düzenlemesi. Sezon ve kampanya değişimlerinde hızlı yenileme." },
     { "icon": "💡", "title": "Tabela ve Lightbox", "desc": "Cephe kutu harf, AVM koridoru lightbox panolar, ışıklı piktogram ve yönlendirme tabelaları." },
     { "icon": "📍", "title": "İç Mekan Uygulaması", "desc": "Duvar grafikleri, zemin folyoları, raf başlıkları, tavan tabelaları ve cam folyo uygulamaları." },
     { "icon": "💰", "title": "POS ve Etiket Tasarımı", "desc": "Fiyat etiketleri, raf altı palet eteği, dönkart ve promosyon afişleri; satış noktası grafikleri." },

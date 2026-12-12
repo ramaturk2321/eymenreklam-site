@@ -11,4 +11,4 @@ date: "2021-08-16"
 order: 16
 ---
 
-Rent Go araç kiralama şubesi için cephe tabelası ve yelken bayrak uygulaması gerçekleştirdik. Kurumsal mavi renkte dikkat çekici mağaza görünürlüğü sağladık.
+Rent Go araç kiralama şubesinin cephe tabelasını ve yelken bayraklarını kurumsal mavi renkte ürettik ve uyguladık.

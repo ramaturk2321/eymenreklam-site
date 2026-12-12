@@ -13,7 +13,7 @@ date: "2026-08-27"
 order: 2
 ---
 
-Kiler GYO'nun Pendik'teki Referans Pendik konut projesi satış ofisi için cephe reklam uygulamasını gerçekleştirdik. Binanın üst bandı boyunca uzanan reklam şeridinde proje görselleri, "Güvenle Yaşayın" ve "Güvenle Yatırım Yapın" mesajları, Kiler GYO ile İlbank logoları ve 444 5 111 çağrı numarası brandaya UV baskı ile uygulandı.
+Kiler GYO'nun Pendik'teki Referans Pendik konut projesi satış ofisinin cephe reklamını uyguladık. Binanın üst bandı boyunca uzanan reklam şeridinde proje görselleri, "Güvenle Yaşayın" ve "Güvenle Yatırım Yapın" mesajları, Kiler GYO ile İlbank logoları ve 444 5 111 çağrı numarası brandaya UV baskı ile uygulandı.
 
 Alt bantta koyu zemin üzerine "kiler GYO | Satış Ofisi" yazısı ve İlbank logosu cephenin köşesini dönerek her iki yönden okunacak şekilde yerleştirildi. Yol kenarına, satış ofisine yönlendiren üç panelli yönlendirme tabelası kuruldu.
 

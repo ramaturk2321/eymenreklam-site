@@ -13,4 +13,4 @@ date: "2024-03-21"
 order: 23
 ---
 
-Keyfet Steakhouse restoran için logo tasarımı, iç mekan 3D tasarımı ve tabela konsept çalışması gerçekleştirdik. Sıcak ahşap tonlarıyla modern bir steakhouse konsepti oluşturduk.
+Keyfet Steakhouse restoranının logosunu, iç mekan 3D tasarımını ve tabela konseptini hazırladık. Konseptte sıcak ahşap tonları kullanıldı.

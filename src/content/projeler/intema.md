@@ -12,4 +12,4 @@ date: "2024-10-05"
 order: 17
 ---
 
-İntema mağazası için iç mekan yönlendirme tabelası üretimi ve montajı gerçekleştirdik. Ahşap dokuyla uyumlu, minimalist tasarımlı asma yönlendirme tabelaları.
+İntema mağazasının iç mekan yönlendirme tabelalarını ürettik ve monte ettik. Asma tipteki tabelalar sade tasarımlı ve mağazanın ahşap dokusuyla uyumlu.

@@ -13,6 +13,6 @@ date: "2026-03-07"
 order: 1
 ---
 
-Eymen Reklam olarak, İstanbul'un en prestijli lokasyonlarından biri olan Etiler'de, otomotiv sektöründe faaliyet gösteren 2Plan markası için kapsamlı bir bina cephe giydirme ve UV baskı projesi gerçekleştirdik.
+İstanbul Etiler'de otomotiv markası 2Plan'ın binasına cephe giydirme ve UV baskı uyguladık.
 
-Markanın kurumsal kimliğini ve "Aracını yenilemek için doğru yerdesin" mesajını, şehrin merkezinde dikkat çekici bir şekilde yansıtmayı hedefledik.
+Cephede markanın kurumsal kimliği ve "Aracını yenilemek için doğru yerdesin" mesajı yer alıyor.

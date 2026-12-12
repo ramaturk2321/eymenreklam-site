@@ -12,9 +12,9 @@
   "listImage": "/images/kutu-harf.webp",
   "features": [
     { "icon": "🔤", "title": "3D Kutu Harf Üretimi", "desc": "Paslanmaz çelik, galvaniz ve alüminyum malzemelerle CNC kesim kutu harf. LED modül aydınlatma ile gece-gündüz marka görünürlüğü." },
-    { "icon": "📐", "title": "CNC Hassas Kesim", "desc": "Bilgisayar kontrollü CNC tezgahlarımızla milimetrik hassasiyette harf ve şekil kesimi. Karmaşık logolar bile kusursuz." },
+    { "icon": "📐", "title": "CNC Hassas Kesim", "desc": "Bilgisayar kontrollü CNC tezgahlarımızla milimetrik hassasiyette harf ve şekil kesimi. Karmaşık logolar da aynı hassasiyetle kesilir." },
     { "icon": "💡", "title": "LED Aydınlatma Sistemleri", "desc": "Enerji tasarruflu LED modüller, adaptörler ve güç kaynakları dahil komple aydınlatma çözümleri. 50.000+ saat ömür." },
-    { "icon": "🏗️", "title": "Profesyonel Montaj", "desc": "Deneyimli montaj ekibimiz her yükseklikte güvenli ve hızlı montaj. Vinç ve platform araçlarıyla çalışıyoruz." },
+    { "icon": "🏗️", "title": "Profesyonel Montaj", "desc": "Montaj ekibimiz her yükseklikte çalışır; vinç ve platform araçları kullanıyoruz." },
     { "icon": "📋", "title": "Ruhsat & Mevzuat Desteği", "desc": "Belediye tabela yönetmeliklerine uygun üretim. Ruhsat başvuru süreçlerinde destek ve danışmanlık." },
     { "icon": "🎨", "title": "3D Tasarım & Ön İzleme", "desc": "Üretim öncesi binanıza özel 3D modelleme ve render. Tabelanızın cephedeki görünümünü önceden görün." }
   ],
@@ -25,7 +25,7 @@
     { "title": "Çatı Tabelası", "desc": "Bina çatısına montajlı büyük ölçekli tabela. Uzak mesafeden marka görünürlüğü.", "image": "/images/urunler/cati-tabela-1.webp", "href": "/urunlerimiz/cati-tabelasi/" },
     { "title": "Neon-Led Tabela", "desc": "Neon görünümlü LED tabela. Düşük enerji tüketimi ile retro estetik.", "image": "/images/urunler/neon-led-1.webp", "href": "/urunlerimiz/neon-led-tabela/" },
     { "title": "Işıklı Blok Tabela", "desc": "İçten aydınlatmalı kutu tabela. Vinileks veya pleksiglas yüzey seçenekleri.", "image": "/images/urunler/isikli-blok-1.webp", "href": "/urunlerimiz/isikli-blok-tabela/" },
-    { "title": "Ofis Tabelası", "desc": "İç mekan kapı ve resepsiyon tabelaları. Şık ve kurumsal görünüm.", "image": "/images/urunler/ofis-tabela-1.webp", "href": "/urunlerimiz/ofis-tabelasi/" },
+    { "title": "Ofis Tabelası", "desc": "İç mekan kapı ve resepsiyon tabelaları.", "image": "/images/urunler/ofis-tabela-1.webp", "href": "/urunlerimiz/ofis-tabelasi/" },
     { "title": "Fener Tabela", "desc": "Duvara dik montajlı çift taraflı, LED veya neon aydınlatmalı tabela.", "image": "/images/urunler/fener-tabela-1.webp", "href": "/urunlerimiz/fener-tabela/" },
     { "title": "Avukat ve Hukuk Bürosu Tabelası", "desc": "Pirinç plaket, pleksi kapı tabelası ve kutu harf modelleri. TBB yönetmeliğine uygun.", "image": "/images/urunler/hukuk-tabela-1.webp", "href": "/urunlerimiz/hukuk-burosu-tabela/" }
   ],
@@ -58,10 +58,10 @@
     "ilceler": ["Pendik", "Tuzla", "Kartal", "Maltepe", "Kadıköy", "Ataşehir", "Ümraniye", "Sancaktepe", "Çekmeköy", "Sultanbeyli", "Üsküdar", "Gebze"]
   },
   "process": [
-    { "step": "01", "title": "Ücretsiz Keşif", "desc": "Uzman ekibimiz projenizi yerinde inceler, ölçüm ve fotoğraflama yapar." },
+    { "step": "01", "title": "Ücretsiz Keşif", "desc": "Ekibimiz projenizi yerinde inceler, ölçüm ve fotoğraflama yapar." },
     { "step": "02", "title": "3D Tasarım", "desc": "Binanıza özel 3D modelleme hazırlanır. Renk, boyut ve malzeme seçimi yapılır." },
     { "step": "03", "title": "CNC Üretim", "desc": "Onaylanan tasarım CNC tezgahlarda üretilir. LED montaj ve boyama yapılır." },
-    { "step": "04", "title": "Montaj & Teslim", "desc": "Profesyonel montaj ekibi yerinde kurulum yapar. Garanti belgesi teslim edilir." }
+    { "step": "04", "title": "Montaj & Teslim", "desc": "Montaj ekibimiz yerinde kurulum yapar. Garanti belgesi teslim edilir." }
   ],
   "sectors": ["Perakende & AVM", "Sanayi & Fabrika", "Sağlık & Hastane", "Eğitim & Kamu", "Otel & Restaurant", "Banka & Finans", "Otomotiv", "İnşaat & Gayrimenkul", "Hukuk Büroları", "Eczane & Klinik"],
   "faq": [

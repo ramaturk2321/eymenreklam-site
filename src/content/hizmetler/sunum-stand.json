@@ -2,7 +2,7 @@
   "title": "Sunum & Stand",
   "seoTitle": "Sunum ve Fuar Standı Pendik İstanbul",
   "description": "Lightbox, roll-up, x-banner ve etkinlik standları. Fuar, mağaza ve etkinlikler için taşınabilir, dayanıklı sunum sistemleri. İstanbul Pendik, ücretsiz teklif.",
-  "heroDesc": "Etkinlik, ticari fuarlar ve mağaza tasarımlarında kullanılan ışıklı tabelalar, roll-up bannerlar, x-bannerlar ve özel stand sistemleri tasarlayıp üretiyoruz. Alüminyum iskelet, LED aydınlatma ve yüksek kaliteli baskılı panellerle profesyonel sunum çözümleri sağlıyoruz.",
+  "heroDesc": "Etkinlik, ticari fuarlar ve mağaza tasarımlarında kullanılan ışıklı tabelalar, roll-up bannerlar, x-bannerlar ve özel stand sistemleri tasarlayıp üretiyoruz. Standlarda alüminyum iskelet, LED aydınlatma ve baskılı paneller kullanıyoruz.",
   "order": 7,
   "listIcon": "📐",
   "listDesc": "Lightbox pano, roll-up banner, X banner ve fuar standı. Taşınabilir ve kalıcı sergileme çözümleri.",
@@ -37,7 +37,7 @@
     {
       "icon": "🖼️",
       "title": "Baskılı Panel Tasarımı",
-      "desc": "Yüksek kaliteli panel baskıları. Kişiselleştirilmiş tasarım ve kurumsal id uygulaması."
+      "desc": "Panel baskıları. Kişiye özel tasarım ve kurumsal kimlik uygulaması."
     },
     {
       "icon": "⚙️",
@@ -78,7 +78,7 @@
     },
     {
       "title": "Yelken Bayrak",
-      "desc": "Rüzgârda dalgalanan dikkat çekici bayrak sistemi. Mağaza önü ve etkinlik alanları için.",
+      "desc": "Rüzgârda dalgalanan bayrak sistemi. Mağaza önü ve etkinlik alanları için.",
       "image": "/images/urunler/yelken-bayrak-1.webp",
       "href": "/urunlerimiz/yelken-bayrak/"
     },

@@ -15,4 +15,4 @@ date: "2024-11-01"
 order: 6
 ---
 
-ASKO için LED ekranlı dev totem tabela tasarımı gerçekleştirdik. 3D mockup çalışmalarıyla müşteriye gerçekçi sunum yaparak onay sürecini hızlandırdık.
+ASKO için LED ekranlı büyük totem tabelayı tasarladık. Onaydan önce müşteriye 3D mockup ile sunduk.

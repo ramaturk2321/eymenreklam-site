@@ -15,4 +15,4 @@ date: "2024-04-10"
 order: 8
 ---
 
-GRL Marine Electronics için fuar standı tasarımı ve uygulaması gerçekleştirdik. Denizcilik sektörüne uygun, ürün deneyimi sunan profesyonel fuar alanı oluşturduk.
+GRL Marine Electronics'in fuar standını tasarladık ve kurduk. Standda ziyaretçilerin ürünleri deneyebileceği bir alan var.

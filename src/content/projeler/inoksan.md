@@ -11,4 +11,4 @@ date: "2024-03-15"
 order: 9
 ---
 
-İnoksan endüstriyel mutfak ekipmanları için fuar standı tasarımı ve uygulaması gerçekleştirdik. Geometrik grafik tasarımla dikkat çekici, modern bir stand alanı oluşturduk.
+İnoksan endüstriyel mutfak ekipmanları için fuar standını tasarladık ve kurduk. Stand yüzeylerinde geometrik grafikler kullanıldı.

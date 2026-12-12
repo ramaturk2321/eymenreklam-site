@@ -7,4 +7,4 @@ date: "2024-06-01"
 order: 19
 ---
 
-Göktemiz İnşaat için KKTC Güzelyurt konut projesi billboard tasarımı gerçekleştirdik. Dikkat çekici görsel ve net bilgi aktarımıyla etkili bir açık hava reklam çalışması.
+Göktemiz İnşaat'ın KKTC Güzelyurt konut projesi için billboard tasarımını hazırladık.

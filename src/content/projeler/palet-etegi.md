@@ -11,4 +11,4 @@ date: "2024-01-10"
 order: 22
 ---
 
-Asperox Sarı Güç kampanyası için palet eteği baskı tasarımı ve uygulaması gerçekleştirdik. Market reyonlarında ürün görünürlüğünü artıran etkili palet eteği çözümleri.
+Asperox Sarı Güç kampanyası için market reyonlarındaki palet eteklerini tasarladık, bastık ve uyguladık.

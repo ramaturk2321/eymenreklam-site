@@ -7,4 +7,4 @@ date: "2025-02-15"
 order: 20
 ---
 
-Mevsim Diş Sağlığı Polikliniği için cam cephe reklam tasarımı gerçekleştirdik. Dikkat çekici görsellerle polikliniğin cadde görünürlüğünü artıran yaratıcı bir tasarım.
+Mevsim Diş Sağlığı Polikliniği'nin cam cephesi için reklam tasarımını hazırladık.

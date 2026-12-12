@@ -12,4 +12,4 @@ date: "2024-09-25"
 order: 7
 ---
 
-MedicaBoss ve Macka's Laboratories markaları için fuar standı tasarımı ve uygulaması gerçekleştirdik. Modern stand tasarımı, ürün sergileme alanları ve marka kimliğine uygun profesyonel sunum alanı oluşturduk.
+MedicaBoss ve Macka's Laboratories markalarının fuar standını tasarladık ve kurduk. Standda ürün sergileme alanları ve marka kimliğine göre hazırlanmış bir sunum alanı var.

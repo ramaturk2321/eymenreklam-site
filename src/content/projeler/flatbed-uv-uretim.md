@@ -1,6 +1,6 @@
 ---
 title: "UV Flatbed Baskı – Üretim Süreci"
-description: "UV flatbed yazıcımızda gerçekleştirdiğimiz yüksek çözünürlüklü baskı üretim süreci."
+description: "UV flatbed yazıcımızda yüksek çözünürlüklü baskının üretim süreci."
 image: "/images/projeler/uv-baski-03.webp"
 images:
   - "/images/projeler/uv-baski-03.webp"

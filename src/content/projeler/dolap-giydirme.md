@@ -12,4 +12,4 @@ date: "2020-10-22"
 order: 5
 ---
 
-Aytaç dondurulmuş et ürünleri için derin dondurucu folyo giydirme tasarımı ve uygulaması gerçekleştirdik. "Bildiğiniz Aytaç'tan %100 dana kuşbaşı ve kıyma denediniz mi?" mesajı dolabın her iki uzun yüzeyinde tekrarlanırken, ürün ambalajları ve pişmiş yemek görselleri market içinde ürün görünürlüğünü artırdı. Kaplama, dolabın ön-arka ve yan yüzeylerini kaplayan tek parça baskı folyo olarak üretildi.
+Aytaç dondurulmuş et ürünleri için derin dondurucuların folyo giydirmesini tasarladık ve uyguladık. "Bildiğiniz Aytaç'tan %100 dana kuşbaşı ve kıyma denediniz mi?" mesajı dolabın iki uzun yüzeyinde tekrarlanıyor; yanında ürün ambalajları ve pişmiş yemek görselleri var. Kaplama, dolabın ön-arka ve yan yüzeylerini kaplayan tek parça baskı folyo olarak üretildi.

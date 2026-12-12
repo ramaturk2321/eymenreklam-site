@@ -8,4 +8,4 @@ date: "2026-03-02"
 order: 3
 ---
 
-Suadiye Marmaris büfe için kurumsal kimliğe uygun mağaza tabelası ve reklam uygulaması gerçekleştirdik. Cephe tabelası, ışıklı kutu harf ve menü panosu ile markanın sokaktan görünürlüğünü artırdık.
+Suadiye Marmaris büfenin tabela ve reklam uygulamalarını kurumsal kimliğine göre yaptık: cephe tabelası, ışıklı kutu harf ve menü panosu.

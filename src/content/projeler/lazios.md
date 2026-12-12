@@ -14,7 +14,7 @@ date: "2026-03-18"
 order: 10
 ---
 
-Lazios pizzacı için ışıklı menü panosu ve lightbox uygulaması gerçekleştirdik. Pizza görselleri ve fiyat listesinin yer aldığı geniş format menü panosu, müşterilerin sipariş sürecini kolaylaştırıyor.
+Lazios pizzacı için ışıklı menü panosu ve lightbox uyguladık. Pizza görselleri ve fiyat listesinin yer aldığı geniş format menü panosu, müşterilerin sipariş sürecini kolaylaştırıyor.
 
 Aralık 2026'da Sultanbeyli'deki şubenin vitrin camlarının arkasına logolu ışıklı kutu tabelalar uyguladık. Kutular girişten ve caddeden ilk görünen yerde duruyor; akşam ışıklar yandığında vitrin dışarıdan uzaktan okunuyor.
 

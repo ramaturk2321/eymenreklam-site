@@ -10,4 +10,4 @@ date: "2025-03-01"
 order: 15
 ---
 
-Yıldız Entegre (VarioClic, VarioDor, Aryen) mağazası için cephe tabelası ve reklam uygulaması gerçekleştirdik. Çoklu marka görünürlüğü sağlayan modern bir cephe tasarımı.
+Yıldız Entegre (VarioClic, VarioDor, Aryen) mağazasının cephe tabelasını ve reklam uygulamalarını yaptık. Cephede üç marka birlikte yer alıyor.

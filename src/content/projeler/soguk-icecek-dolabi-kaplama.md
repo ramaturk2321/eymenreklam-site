@@ -8,4 +8,4 @@ date: "2020-11-26"
 order: 5
 ---
 
-Market içi dikey camlı içecek dolapları için folyo kaplama tasarımı ve uygulaması gerçekleştirdik. Buz dokulu mavi zemin üzerine "Tazelen – Canlan – Ferahla – Serinle" akışıyla yerleştirilen gazoz, kola, meyve suyu ve su görselleri; alın (kaşlık) bölümündeki "Soğuk İçecek" başlığıyla tamamlandı. Yan yüzeyler ve alın panosu tek parça baskı folyo ile giydirildi.
+Market içi dikey camlı içecek dolaplarının folyo kaplamasını tasarladık ve uyguladık. Buz dokulu mavi zemin üzerine "Tazelen – Canlan – Ferahla – Serinle" akışıyla yerleştirilen gazoz, kola, meyve suyu ve su görselleri; alın (kaşlık) bölümündeki "Soğuk İçecek" başlığıyla tamamlandı. Yan yüzeyler ve alın panosu tek parça baskı folyo ile giydirildi.

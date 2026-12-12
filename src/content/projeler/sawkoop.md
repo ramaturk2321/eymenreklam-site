@@ -12,4 +12,4 @@ date: "2026-03-05"
 order: 6
 ---
 
-Sawkoop firması için bina çatısına kutu harf tabela üretim ve montaj uygulaması gerçekleştirdik. Gri zemin üzerine beyaz ve mavi kutu harf harflerle marka görünürlüğü sağlandı. Modern bina cephesiyle uyumlu, uzak mesafeden okunaklı tasarım.
+Sawkoop firmasının bina çatısındaki kutu harf tabelayı ürettik ve monte ettik. Gri zemin üzerinde beyaz ve mavi kutu harfler var; tabela uzak mesafeden okunuyor.

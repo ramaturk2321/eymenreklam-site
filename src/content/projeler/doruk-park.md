@@ -12,4 +12,4 @@ date: "2026-03-13"
 order: 8
 ---
 
-Doruk Park Villaları projesi için doğal taş duvar üzerine kutu harf tabela uygulaması gerçekleştirdik. Yeşil yaprak logosu ve beyaz-yeşil renk kombinasyonuyla doğayla uyumlu, şık bir giriş tabelası tasarladık.
+Doruk Park Villaları'nın girişinde doğal taş duvar üzerine kutu harf tabela uyguladık. Tabelada yeşil yaprak logosu ve beyaz-yeşil renkler var.

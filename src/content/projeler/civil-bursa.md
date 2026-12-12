@@ -11,4 +11,4 @@ date: "2026-03-02"
 order: 4
 ---
 
-Civil markası için Bursa Nilüfer mağazasında cephe tabelası ve iç mekân görsel uygulamaları gerçekleştirdik. Markanın kurumsal kimliğine uygun cephe düzeni ve mağaza içi yönlendirme/görsel çalışmaları tek elden üretildi ve monte edildi. Mağaza içi görseller dekota levha üzerine UV baskı ile basıldı.
+Civil'in Bursa Nilüfer mağazasında cephe tabelasını ve iç mekân görsellerini yaptık. Markanın kurumsal kimliğine uygun cephe düzeni ve mağaza içi yönlendirme/görsel çalışmaları tek elden üretildi ve monte edildi. Mağaza içi görseller dekota levha üzerine UV baskı ile basıldı.

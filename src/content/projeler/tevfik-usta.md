@@ -16,6 +16,6 @@ date: "2024-08-20"
 order: 3
 ---
 
-Tevfik Usta Kebap restoran zinciri için cephe tabelası, ışıklı kutu harf ve iç mekan reklam uygulamaları gerçekleştirdik. Geleneksel konsepte uygun, modern ve dikkat çekici bir görünüm sağladık.
+Tevfik Usta Kebap restoran zinciri için cephe tabelası, ışıklı kutu harf ve iç mekan reklam uygulamalarını yaptık. Tasarım restoranın geleneksel konseptine göre hazırlandı.
 
 Eylül 2026'da Ataşehir şubesinin ışıklı cephe tabelasında arıza giderme ve bakım çalışmasını tamamladık; tabela aynı gün yeniden ışıklı hâlde teslim edildi.

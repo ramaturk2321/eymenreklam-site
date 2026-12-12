@@ -10,4 +10,4 @@ date: "2025-02-01"
 order: 14
 ---
 
-Unkar fabrika girişi için hak-et ve Unkar markalarını bir arada taşıyan totem tabela tasarımı, imalatı ve montajını gerçekleştirdik.
+Unkar fabrika girişindeki, hak-et ve Unkar markalarını birlikte taşıyan totem tabelayı tasarladık, ürettik ve monte ettik.

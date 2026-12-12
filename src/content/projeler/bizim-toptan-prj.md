@@ -13,4 +13,4 @@ date: "2021-06-10"
 order: 24
 ---
 
-Bizim Toptan Market için roll-up banner, mağaza içi stand ve promosyon materyalleri tasarımı ve üretimi gerçekleştirdik.
+Bizim Toptan Market için roll-up banner, mağaza içi stand ve promosyon materyallerini tasarladık ve ürettik.

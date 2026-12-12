@@ -34,7 +34,7 @@
     ]
   },
   "features": [
-    { "icon": "🏭", "title": "Kendi Tesisimizde Üretim", "desc": "Pendik atölyemizde 5 adet profesyonel baskı makinesi. Aracı yok, taşeron yok, kalite kontrol bizde." },
+    { "icon": "🏭", "title": "Kendi Tesisimizde Üretim", "desc": "Pendik atölyemizde 5 adet baskı makinesi. Aracı yok, taşeron yok, kalite kontrol bizde." },
     { "icon": "📏", "title": "320 cm Büyük Format", "desc": "Branda, bez, banner ve mesh baskıda tek parça 320 cm genişlik. Uzunluk sınırsız." },
     { "icon": "📸", "title": "Yüksek Çözünürlüklü Fotoblok", "desc": "Fotoğraf kalitesi dijital baskı. 300 DPI ye kadar çözünürlük. Mat veya parlak yüzey seçeneği." },
     { "icon": "🎴", "title": "Kurumsal Basılı Malzeme", "desc": "Kartvizit, kağıt, zarf, fatura formu, beyanname vs. kurumsal materyallerin çalışmaya hazır baskısı." },
@@ -47,9 +47,9 @@
     { "title": "Fotoblok Baskı", "desc": "Fotoğraf kalitesi baskılar. Mat, parlak veya premium kağıt seçenekleri.", "image": "/images/urunler/fotoblok-1.webp", "href": "/urunlerimiz/fotoblok/" }
   ],
   "process": [
-    { "step": "01", "title": "Dosya Hazırlığı", "desc": "PDF formatında tasarım dosyası gönderirsiniz. Renk ayarı CMYK olmalı, yüksek çözünürlük (300 DPI) gerekmektedir." },
+    { "step": "01", "title": "Dosya Hazırlığı", "desc": "PDF formatında tasarım dosyası gönderirsiniz. Renk ayarı CMYK, çözünürlük 300 DPI olmalı." },
     { "step": "02", "title": "Baskı Öncesi Kontrol", "desc": "Dosya kontrol edilerek renk ve boyut doğruluğu sağlanır. Düzeltme gerekirse bildiririz." },
-    { "step": "03", "title": "Dijital Baskı", "desc": "Malzemeniz dijital baskı makinesine yüklenir. Makine üzerinde renk ayarı yapılarak yüksek kalitede baskı sağlanır." },
+    { "step": "03", "title": "Dijital Baskı", "desc": "Malzemeniz dijital baskı makinesine yüklenir, makinede renk ayarı yapılır ve baskı alınır." },
     { "step": "04", "title": "Sonlandırma & Teslim", "desc": "Kesim, katlanma, cilt vb. işlemler yapılır. Kontrol ve paketleme sonrası teslim edilir." }
   ],
   "sectors": ["Perakende & AVM", "Sağlık & Hastane", "Eğitim & Kamu", "Sanayi & Fabrika", "Banka & Finans", "Hukuk Büroları", "Turizm & Otelcilik", "Pazarlama & Reklam", "Medya & Yayın", "Organizasyon & Etkinlik"],

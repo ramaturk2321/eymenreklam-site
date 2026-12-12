@@ -14,4 +14,4 @@ date: "2025-01-20"
 order: 18
 ---
 
-Doruk Çikolata markası için kapsamlı grafik tasarım çalışmaları gerçekleştirdik. Dubai Lezzeti ürün afişi, fuar broşürü, İstanbul temalı hediye kutusu ambalaj tasarımı ile markanın görsel kimliğini güçlendirdik.
+Doruk Çikolata için grafik tasarım işleri yaptık: Dubai Lezzeti ürün afişi, fuar broşürü ve İstanbul temalı hediye kutusu ambalajı.

@@ -8,4 +8,4 @@ date: "2020-11-16"
 order: 5
 ---
 
-Dondurma reyonu için sepetli soğuk dolabın folyo kaplama tasarımını ve uygulamasını gerçekleştirdik. Turkuaz ahşap zemin üzerine yerleştirilen külah ve top dondurma görselleri, "Lezzetin Tadını Çıkar" rozetiyle birleşerek serinletici ve iştah açıcı bir reyon görünümü sağladı.
+Dondurma reyonundaki sepetli soğuk dolabın folyo kaplamasını tasarladık ve uyguladık. Turkuaz ahşap zemin üzerinde külah ve top dondurma görselleri ile "Lezzetin Tadını Çıkar" rozeti var.

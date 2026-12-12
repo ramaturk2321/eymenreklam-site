@@ -10,7 +10,7 @@ date: "2026-08-15"
 order: 3
 ---
 
-Boldy Yemek ve Market'in Bulvar 216 Ataşehir mağazası için cephe branda germe uygulaması gerçekleştirdik. Markanın "Neden Boldy?" iletişim panosu dijital baskı brandaya basıldı ve mağaza cephesindeki kapalı bölüme hazırlanan kasaya gerdirilerek çıta ile sabitlendi.
+Boldy Yemek ve Market'in Bulvar 216 Ataşehir mağazasının cephesine branda gerdik. Markanın "Neden Boldy?" iletişim panosu dijital baskı brandaya basıldı ve mağaza cephesindeki kapalı bölüme hazırlanan kasaya gerdirilerek çıta ile sabitlendi.
 
 Çıta ile germe yönteminde branda, kasanın çevresine gergin şekilde sarılıp çıta ile kapatılır. Böylece yüzeyde dalga ve kırışma kalmaz, kenarlar temiz biter; branda gerektiğinde sökülüp yenisiyle değiştirilebilir. Kampanya dönemlerinde cephe görselini yenilemek isteyen market ve mağazalar için ekonomik ve pratik bir çözümdür.
 

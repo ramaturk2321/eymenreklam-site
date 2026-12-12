@@ -10,4 +10,4 @@ date: "2025-01-15"
 order: 1
 ---
 
-Meydan 77 Alışveriş Merkezi için komple cephe tabelası ve totem tabela projesi gerçekleştirdik. File, Pınar, GİYO, Koçtaş, Flo gibi markaların tüm cephe reklamları ve yönlendirme tabelaları tek elden üretildi.
+Meydan 77 Alışveriş Merkezi'nin cephe tabelalarının tamamını ve totem tabelasını yaptık. File, Pınar, GİYO, Koçtaş, Flo gibi markaların tüm cephe reklamları ve yönlendirme tabelaları tek elden üretildi.

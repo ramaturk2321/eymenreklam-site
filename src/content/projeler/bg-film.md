@@ -13,4 +13,4 @@ date: "2024-05-15"
 order: 4
 ---
 
-BG Film ve A90 stüdyo binası için kutu harf tabela tasarımı ve uygulaması gerçekleştirdik. Minimalist ve modern tasarımıyla binanın cephesine şık bir görünüm kazandırdık.
+BG Film ve A90 stüdyo binasının kutu harf tabelasını tasarladık ve uyguladık. Tasarım sade tutuldu.

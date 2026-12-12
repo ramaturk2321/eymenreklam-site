@@ -16,4 +16,4 @@ date: "2026-03-11"
 order: 7
 ---
 
-2Plan Otomotiv'in Eskişehir şubesi için totem tabela üretim ve montaj projesi gerçekleştirdik. Beton temel üzerine yerleştirilen ışıklı totem tabela, tesis girişinde marka görünürlüğünü en üst seviyeye çıkarıyor.
+2Plan Otomotiv'in Eskişehir şubesi için totem tabelayı ürettik ve monte ettik. Işıklı totem, tesis girişinde beton temel üzerine oturuyor.

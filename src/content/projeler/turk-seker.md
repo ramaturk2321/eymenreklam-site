@@ -7,4 +7,4 @@ date: "2024-07-20"
 order: 10
 ---
 
-Türk Şeker Çiftçi İletişim Noktası için cephe kutu harf tabela üretimi ve montajı gerçekleştirdik. Kurumsal renklere uygun, ışıklı kutu harf tabelayla markanın cadde görünürlüğünü artırdık.
+Türk Şeker Çiftçi İletişim Noktası'nın cephesine kurumsal renklerde ışıklı kutu harf tabela ürettik ve monte ettik.
