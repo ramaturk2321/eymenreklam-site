@@ -4026,8 +4026,8 @@ export function lcScene(S,render,iconLC,lightingState){
  plane(0,4.49,.185,.906,1.002,printMat(logo,.68));
  measureKey='1';
  box(0,3.44,.066,4,1,.21,black);
- // Derzli antrasit panel, buz beyazı neon ve vektör kutu harfler
- const neon=lightMat(paint(0xcbd3df,.31,.14),0xc5e6ff,2.8,.05);
+ // Derzli antrasit panel, turuncu neon ve vektör kutu harfler
+ const neon=lightMat(paint(0xcbd3df,.38,.08),0xff4104,.94,0);
  const rail=paint(0x6b6b6e,.31,.5);
  for(let i=0;i<6;i++){
   const y=3.44+(2.5-i)*.165;
@@ -4055,14 +4055,23 @@ export function lcScene(S,render,iconLC,lightingState){
    c.globalCompositeOperation='lighter';
    for(const [blur,power] of [[10,.64],[31,.55],[70,.3]]){
     c.filter='blur('+blur+'px)';c.fillStyle='rgba(255,110,31,'+power+')';c.fill(contour,'evenodd');
-    c.fillStyle='rgba(173,207,255,'+power+')';
+   }
+ });
+ aura(glowSign,0,3.445,.219,4,1.25,1.9);
+ // Neonların metal üzerindeki yansıması da tüplerle birlikte yanar.
+ const glowStrips=decal(2048,640,c=>{
+   c.fillStyle='black';c.fillRect(0,0,2048,640);
+   c.globalCompositeOperation='lighter';
+   for(const [blur,power] of [[5,.52],[14,.48],[30,.23]]){
+    c.filter='blur('+blur+'px)';
+    c.fillStyle='rgba(255,63,7,'+power+')';
     for(let i=0;i<5;i++)for(const dir of [-1,1]){
      const x=i<2?1.374:.63;
      c.fillRect(1024+(dir===1?x:-1.906)*512,320+((i-2)*.165+.005)*512-5,(1.906-x)*512,10)
     }
    }
  });
- aura(glowSign,0,3.445,.219,4,1.25,1.9);
+ const stripHalo=aura(glowStrips,0,3.445,.214,4,1.25,.84).material;
  const pool=decal(384,384,c=>{
   const g=c.createRadialGradient(192,192,0,192,192,192);
   for(const [k,v] of [[0,'#ffeed0'],[.20,'#c5a678'],[.55,'#674525'],[1,'#000']])g.addColorStop(k,v);
@@ -4284,14 +4293,14 @@ export function lcScene(S,render,iconLC,lightingState){
  const smooth=(a,b,t)=>{const x=limit((t-a)/(b-a),0,1);return x*x*(3-2*x)};
  function lighting(t){
   shade=t;
-  const n=smooth(.12,1,t),led=smooth(.43,.69,t);
+  const n=smooth(.12,1,t),led=smooth(.43,.69,t),strips=smooth(.62,.89,t);
   scene.background=new T.Color(0xe7ebf0).lerp(new T.Color(0x111c31),n);
   ambient.intensity=mix(.78,.108,n);ambient.color.set(0xe7efff).lerp(new T.Color(0x658ee6),n);
   sun.intensity=mix(1.67,.086,n);sun.color.set(0xffe7cc).lerp(new T.Color(0x86aafa),n);
   scene.environmentIntensity=mix(.52,.069,n);
-  for(const [m,night,day] of emis)m.emissiveIntensity=mix(day,night,m===neon?smooth(.62,.89,t):m===face?led:n);
+  for(const [m,night,day] of emis)m.emissiveIntensity=mix(day,night,m===neon?strips:m===face?led:n);
   for(const l of insideLights)l.intensity=mix(1.49,2.11,n);
-  for(const [m,strength] of glows){m.opacity=strength*(m===glows[0][0]?led:n);m.visible=m.opacity>.001}
+  for(const [m,strength] of glows){m.opacity=strength*(m===stripHalo?strips:m===glows[0][0]?led:n);m.visible=m.opacity>.001}
   for(const b of tools.querySelectorAll('button')){
    const k=b.dataset.lc;
    b.setAttribute('aria-pressed',String(k===(t>=.5?'night':'day')||k===({dis:'home',ic:'inside','1':'detail',macro:'detail',ad:'ad'})[id]))
