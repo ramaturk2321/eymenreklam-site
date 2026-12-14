@@ -17,6 +17,7 @@
     "@astrojs/sitemap": "^3.7.1",
     "@tailwindcss/vite": "^4.2.2",
     "@vercel/analytics": "^2.0.1",
+    "@vercel/functions": "^3.13.0",
     "astro": "^6.0.6",
     "tailwindcss": "^4.2.2"
   },
