@@ -169,6 +169,60 @@ const kirintiSema = kirintiAdi ? {
       // Form success dallarından çağrılabilsin diye global yardımcı
       window.trackEvent = (name, props) => send(name, props);
 
+      // ── Google Ads → WhatsApp gerçek mesaj ölçümü (15 Ara 2026) ──────────────────
+      // Reklamdan gelen ziyaretçinin tıklama kimliği (gclid/gbraid/wbraid) 90 gün saklanır.
+      // Bu ziyaretçi WhatsApp'a tıklarsa hazır mesajın sonuna "(Web kodu: XXXXXX)" eklenir ve
+      // kod + kimlik Supabase'e yazılır. 0545'e o kodla mesaj gelince mini'deki eşleştirici
+      // kodu işaretler, Google Ads her gün eşleşenleri "WhatsApp mesaji geldi" olarak çeker.
+      // Organik ziyaretçide (kimlik yok) hiçbir şey değişmez. Sır yok: uç nokta herkese açık,
+      // yalnız kendi alan adımızdan kayıt kabul eder.
+      const ADS_ANAHTAR = 'eymen_ads_tik';
+      const ADS_UC = 'https://fjsxyndnsshdiuotwpex.supabase.co/functions/v1/ads-wa/ref';
+      const BIZIM_WA = '905455491162';
+      try {
+        const q = new URLSearchParams(location.search);
+        const tik = { gclid: q.get('gclid'), gbraid: q.get('gbraid'), wbraid: q.get('wbraid') };
+        if (tik.gclid || tik.gbraid || tik.wbraid) {
+          localStorage.setItem(ADS_ANAHTAR, JSON.stringify({ ...tik, t: Date.now() }));
+        }
+      } catch (e) {}
+
+      function adsTiklamasi() {
+        try {
+          const k = JSON.parse(localStorage.getItem(ADS_ANAHTAR) || 'null');
+          if (!k || Date.now() - k.t > 90 * 86400 * 1000) return null;
+          return k;
+        } catch (e) { return null; }
+      }
+
+      function yeniKod() {
+        const harf = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';   // I, L, O, 0, 1 yok (karışmasın)
+        const r = new Uint8Array(6);
+        crypto.getRandomValues(r);
+        return Array.from(r, (b) => harf[b % harf.length]).join('');
+      }
+
+      // Bağlantı bizim hattımıza gidiyorsa ve ziyaretçi reklamdan geldiyse mesaja kod ekler.
+      function waKoduEkle(link) {
+        const k = adsTiklamasi();
+        if (!k) return null;
+        let url;
+        try { url = new URL(link.href); } catch (e) { return null; }
+        if (url.pathname.replace(/\//g, '') !== BIZIM_WA) return null;
+        const mevcut = url.searchParams.get('text') || 'Merhaba, web sitenizden yazıyorum.';
+        if (/\(Web kodu: [A-Z2-9]{6}\)/.test(mevcut)) return null;   // aynı bağlantıya ikinci tık
+        const kod = yeniKod();
+        url.searchParams.set('text', `${mevcut} (Web kodu: ${kod})`);
+        link.href = url.toString();
+        const govde = JSON.stringify({ ref: kod, gclid: k.gclid, gbraid: k.gbraid, wbraid: k.wbraid, sayfa: location.pathname });
+        try {
+          if (!(navigator.sendBeacon && navigator.sendBeacon(ADS_UC, govde))) {
+            fetch(ADS_UC, { method: 'POST', body: govde, keepalive: true, mode: 'no-cors' });
+          }
+        } catch (e) {}
+        return kod;
+      }
+
       // WhatsApp ve telefon tıklamalarını site genelinde yakala (event delegation)
       document.addEventListener('click', (e) => {
         const link = e.target instanceof Element ? e.target.closest('a') : null;
@@ -177,7 +231,9 @@ const kirintiSema = kirintiAdi ? {
         if (href.includes('wa.me')) {
           // Sosyal paylaşım linki (wa.me/?text=...) hariç → sadece bize yazan lead'ler
           if (!/wa\.me\/\?/.test(href)) {
-            send('whatsapp_click', { path: location.pathname });
+            let kod = null;
+            try { kod = waKoduEkle(link); } catch (err) {}
+            send('whatsapp_click', kod ? { path: location.pathname, wa_kod: kod } : { path: location.pathname });
           }
         } else if (href.indexOf('tel:') === 0) {
           send('phone_click', { number: href.slice(4), path: location.pathname });

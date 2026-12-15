@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { contact } from '../lib/site-data';
 
-const guncelleme = '4 Ağustos 2026';
+const guncelleme = '15 Aralık 2026';
 
 const cerezler = [
   {
@@ -18,6 +18,13 @@ const cerezler = [
     tur: 'Analitik',
     sure: 'Oturum',
     amac: 'Sayfa görüntüleme ve site performansını çerezsiz, anonim biçimde ölçer.',
+  },
+  {
+    ad: 'eymen_ads_tik (yerel depolama)',
+    saglayici: 'Eymen Reklam',
+    tur: 'Reklam ölçümü',
+    sure: '90 gün',
+    amac: 'Siteye bir Google reklamına tıklayarak geldiyseniz reklam tıklama kimliğini saklar. WhatsApp’tan yazdığınızda mesajınıza eklenen kısa “Web kodu” ile reklamın sonuç verip vermediğini ölçeriz. Profil çıkarılmaz, başka sitelerde kullanılmaz.',
   },
 ];
 ---
@@ -51,8 +58,8 @@ const cerezler = [
         <div>
           <h2 class="text-xl md:text-2xl font-bold text-koyu-900 mb-4 pb-2 border-b border-koyu-100">Bu Sitede Hangi Çerezler Kullanılıyor?</h2>
           <p class="mb-4">
-            Sitemizde <strong>reklam veya profilleme amaçlı çerez kullanılmamaktadır</strong>. Kullanılan çerezler
-            yalnızca site trafiğini ölçmeye yöneliktir:
+            Sitemizde <strong>profilleme veya yeniden hedefleme amaçlı çerez kullanılmamaktadır</strong>. Kullanılan
+            çerezler ve yerel depolama kayıtları site trafiğini ve reklamlarımızın sonucunu ölçmeye yöneliktir:
           </p>
           <div class="overflow-x-auto">
             <table class="w-full text-sm border border-koyu-200 rounded-xl overflow-hidden">
