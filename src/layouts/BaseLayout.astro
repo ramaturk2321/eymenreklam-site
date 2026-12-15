@@ -212,7 +212,9 @@ const kirintiSema = kirintiAdi ? {
         const mevcut = url.searchParams.get('text') || 'Merhaba, web sitenizden yazıyorum.';
         if (/\(Web kodu: [A-Z2-9]{6}\)/.test(mevcut)) return null;   // aynı bağlantıya ikinci tık
         const kod = yeniKod();
-        url.searchParams.set('text', `${mevcut} (Web kodu: ${kod})`);
+        // Kod ilk satırda: hazır mesajlar "Firma adı: " gibi müşterinin dolduracağı yerle biter,
+        // imleç sonda kalır. Boşluk %20 olsun (URLSearchParams "+" yazar, WhatsApp çözmeyebilir).
+        url.search = '?text=' + encodeURIComponent(`(Web kodu: ${kod})\n${mevcut}`);
         link.href = url.toString();
         const govde = JSON.stringify({ ref: kod, gclid: k.gclid, gbraid: k.gbraid, wbraid: k.wbraid, sayfa: location.pathname });
         try {
