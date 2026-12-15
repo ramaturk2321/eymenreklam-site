@@ -2,21 +2,21 @@
 import { contact, getWhatsAppUrl } from '../lib/site-data';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
-// 138 sayfa, public/promosyon/pages/001.webp ... 138.webp
-const TOTAL = 138;
+// 265 sayfa, public/promosyon/pages/001.webp ... 265.webp (2027 fiyat listesi)
+const TOTAL = 265;
 const pages = Array.from({ length: TOTAL }, (_, i) =>
   `/promosyon/pages/${String(i + 1).padStart(3, '0')}.webp`
 );
 ---
 
 <BaseLayout kirinti="Promosyon Ürünleri"
-  title="Promosyon Ürünleri Kataloğu 2026"
-  description="Eymen Reklam 2026 promosyon ürünleri online kataloğu. Kalemler, defterler, kupalar, çantalar ve daha fazlası — sayfaları çevirerek inceleyin.">
+  title="Promosyon Ürünleri Kataloğu 2027"
+  description="Eymen Reklam 2027 promosyon ürünleri online kataloğu ve fiyat listesi. Kalemler, defterler, kupalar, çantalar ve daha fazlası — sayfaları çevirerek inceleyin.">
 
   <section class="bg-krem-100 pt-8 pb-4">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <p class="text-eymen-700 text-xs font-semibold tracking-wider mb-1">ONLİNE KATALOG</p>
-      <h1 class="text-2xl md:text-3xl font-extrabold text-koyu-900">Promosyon Ürünleri 2026</h1>
+      <h1 class="text-2xl md:text-3xl font-extrabold text-koyu-900">Promosyon Ürünleri 2027</h1>
       <p class="text-koyu-600 text-sm mt-1 hidden md:block">Sayfayı çevirmek için kenarlara tıklayın · ürünleri yakından görmek için sayfaya çift tıklayın veya 🔍 Yakınlaştır'a basın</p>
     </div>
   </section>
@@ -58,7 +58,7 @@ const pages = Array.from({ length: TOTAL }, (_, i) =>
         <button id="ctrl-next" class="ctrl-btn">Sonraki ›</button>
         <button id="ctrl-zoom" class="ctrl-btn ctrl-btn-accent" aria-label="Yakınlaştır">🔍 Yakınlaştır</button>
         <button id="ctrl-fs" class="ctrl-btn" aria-label="Tam ekran">⛶ Tam Ekran</button>
-        <a href="/promosyon/eymen-promosyon-katalog-2026.pdf" download
+        <a href="/promosyon/eymen-promosyon-katalog-2027.pdf" download
            class="ctrl-btn" aria-label="PDF olarak indir">⬇ PDF İndir</a>
       </div>
 
