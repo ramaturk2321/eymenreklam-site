@@ -9,6 +9,35 @@ import { getCollection } from 'astro:content';
 // Kategori sekmeleri ve ürünleri
 const categories = [
   {
+    id: 'bez-baski',
+    label: 'Branda & Bez Baskı',
+    products: [
+      { img: '/images/projeler/kahve-dunyasi-balikesir-10burda-1.webp', title: 'Kahve Dünyası Balıkesir 10 Burda AVM – Teras Kapama Baskısı', href: '/projelerimiz/kahve-dunyasi-balikesir-10burda/', proje: true },
+      { img: '/images/projeler/etiler-2plan-4.webp', title: '2Plan Etiler – Bina Cephe Giydirme', href: '/projelerimiz/etiler-2plan/', proje: true },
+      { img: '/images/projeler/civil-neomarin-cadir-1.webp', title: 'Civil Neomarin – Çadır Mağaza Branda Giydirme', href: '/projelerimiz/civil-neomarin-cadir/', proje: true },
+      { img: '/images/projeler/civil-tasdelen-1.webp', title: 'Civil Çekmeköy Taşdelen – Cephe Branda', href: '/projelerimiz/civil-cekmekoy-tasdelen-branda/', proje: true },
+      { img: '/images/projeler/boldy-bulvar-216-1.webp', title: 'Boldy Bulvar 216 – Cephe Branda Germe', href: '/projelerimiz/boldy-bulvar-216/', proje: true },
+      { img: '/images/projeler/zuber-padel-izmir-1.webp', title: 'Züber Padel İzmir – Kort Branda & Mesh', href: '/projelerimiz/zuber-padel-izmir/', proje: true },
+      { img: '/images/urunler/market-branda-1.webp', title: 'Market Branda', href: '/urunlerimiz/market-branda/' },
+      { img: '/images/urunler/mesh-5.webp', title: 'Mesh (Delikli) Branda Baskı', href: '/urunlerimiz/mesh-baski/' },
+      { img: '/images/urunler/emlak-branda-3.webp', title: 'Bez & Branda Baskı', href: '/urunlerimiz/bez-branda-baski/' },
+      { img: '/images/urunler/bez-pankart-4.webp', title: 'Bez Pankart', href: '/urunlerimiz/bez-pankart/' },
+      { img: '/images/urunler/emlak-branda-1.webp', title: 'Emlak İlan Branda', href: '/urunlerimiz/emlak-ilan-branda/' },
+    ]
+  },
+  {
+    id: 'uv-baski',
+    label: 'UV Baskı',
+    products: [
+      { img: '/images/urunler/uv-baski-1.webp', title: 'UV Baskı Ürünleri', href: '/urunlerimiz/uv-baski/' },
+      { img: '/images/urunler/dekota-uv-1.webp', title: 'Dekota UV Baskı', href: '/urunlerimiz/uv-baski/' },
+      { img: '/images/urunler/uv-flatbed-1.webp', title: 'Karton & PVC UV Baskı', href: '/urunlerimiz/uv-baski/' },
+      { img: '/images/projeler/etiler-2plan-4.webp', title: 'Etiler 2Plan – UV Baskı Vinil Germe', href: '/projelerimiz/etiler-2plan/', proje: true },
+      { img: '/images/projeler/uv-baski-03.webp', title: 'UV Flatbed Üretim', href: '/projelerimiz/flatbed-uv-uretim/', proje: true },
+      { img: '/images/projeler/boldy-1453-maslak-1.webp', title: 'Boldy 1453 AVM – Dekota UV Baskı Duvar Panosu', href: '/projelerimiz/boldy-1453-maslak/', proje: true },
+    ]
+  },
+  {
     id: 'tabela',
     label: 'Tabela',
     products: [
@@ -37,31 +66,6 @@ const categories = [
       { img: '/images/projeler/unkar-totem-1.webp', title: 'Unkar – Totem Tabela', href: '/projelerimiz/unkar-totem/', proje: true },
       { img: '/images/projeler/bg-film-1.webp', title: 'BG Film – Kutu Harf Tabela', href: '/projelerimiz/bg-film/', proje: true },
       { img: '/images/projeler/camlibel-esentepe-1.webp', title: 'Çamlıbel Kartal Esentepe – Işıklı Cephe Tabelası', href: '/projelerimiz/camlibel-kartal-esentepe/', proje: true },
-    ]
-  },
-  {
-    id: 'uv-baski',
-    label: 'UV Baskı',
-    products: [
-      { img: '/images/urunler/uv-baski-1.webp', title: 'UV Baskı Ürünleri', href: '/urunlerimiz/uv-baski/' },
-      { img: '/images/urunler/dekota-uv-1.webp', title: 'Dekota UV Baskı', href: '/urunlerimiz/uv-baski/' },
-      { img: '/images/urunler/uv-flatbed-1.webp', title: 'Karton & PVC UV Baskı', href: '/urunlerimiz/uv-baski/' },
-      { img: '/images/projeler/etiler-2plan-4.webp', title: 'Etiler 2Plan – UV Baskı Vinil Germe', href: '/projelerimiz/etiler-2plan/', proje: true },
-      { img: '/images/projeler/uv-baski-03.webp', title: 'UV Flatbed Üretim', href: '/projelerimiz/flatbed-uv-uretim/', proje: true },
-      { img: '/images/projeler/boldy-1453-maslak-1.webp', title: 'Boldy 1453 AVM – Dekota UV Baskı Duvar Panosu', href: '/projelerimiz/boldy-1453-maslak/', proje: true },
-    ]
-  },
-  {
-    id: 'bez-baski',
-    label: 'Branda & Bez Baskı',
-    products: [
-      { img: '/images/projeler/boldy-bulvar-216-1.webp', title: 'Boldy Bulvar 216 – Cephe Branda Germe', href: '/projelerimiz/boldy-bulvar-216/', proje: true },
-      { img: '/images/projeler/zuber-padel-izmir-1.webp', title: 'Züber Padel İzmir – Kort Branda & Mesh', href: '/projelerimiz/zuber-padel-izmir/', proje: true },
-      { img: '/images/urunler/market-branda-1.webp', title: 'Market Branda', href: '/urunlerimiz/market-branda/' },
-      { img: '/images/urunler/mesh-5.webp', title: 'Mesh (Delikli) Branda Baskı', href: '/urunlerimiz/mesh-baski/' },
-      { img: '/images/urunler/emlak-branda-3.webp', title: 'Bez & Branda Baskı', href: '/urunlerimiz/bez-branda-baski/' },
-      { img: '/images/urunler/bez-pankart-4.webp', title: 'Bez Pankart', href: '/urunlerimiz/bez-pankart/' },
-      { img: '/images/urunler/emlak-branda-1.webp', title: 'Emlak İlan Branda', href: '/urunlerimiz/emlak-ilan-branda/' },
     ]
   },
   {
@@ -146,9 +150,9 @@ const categories = [
 // Hero altındaki 3 ana hizmet kartı (19 Eyl 2026: UV ve branda öne çıkarma kararı; 28 Eyl: görseller gerçek proje fotoğraflarıyla değişti;
 // 13 Ara: görseller kurumsal marka projeleriyle değişti — Beko, Ülker, Züber)
 const anaHizmetler = [
-  { href: '/hizmetlerimiz/tabela/', img: '/images/projeler/beko-bereket-totem-1.webp', pos: '50% 40%', alt: 'Beko bayisi Bereket Mobilya önünde Eymen Reklam imalatı kutu harf logolu totem tabela', etiket: 'İMALAT + MONTAJ', title: 'Tabela İmalatı', desc: 'Kutu harf, totem, ışıklı ve çatı tabelası. Keşiften montaja kendi ekibimizle.' },
+  { href: '/hizmetlerimiz/bez-baski/', img: '/images/projeler/zuber-padel-izmir-2.webp', pos: '50% 30%', alt: 'Züber Padel Club İzmir kortlarında ZÜBER logolu kuşgözlü PVC branda baskılar', etiket: '320 cm KENDİ TESİSİMİZDE', title: 'Branda & Bez Baskı', desc: 'Mağaza ve cephe brandası, mesh, bez afiş. Şubelere toplu üretim, kuşgözü ve montaj bizden.' },
   { href: '/hizmetlerimiz/uv-baski/', img: '/images/projeler/uv-baski-11.webp', pos: '50% 15%', alt: 'Eymen Reklam atölyesinde Ülker için UV baskıyla basılmış "Ülker varsa mutluluk var" panoları', etiket: '3x2 m FLATBED', title: 'UV Baskı', desc: 'Cam, ahşap, metal, pleksi ve kompozite doğrudan baskı. Kesim ve montaj dâhil.' },
-  { href: '/hizmetlerimiz/bez-baski/', img: '/images/projeler/zuber-padel-izmir-2.webp', pos: '50% 30%', alt: 'Züber Padel Club İzmir kortlarında ZÜBER logolu kuşgözlü PVC branda baskılar', etiket: '320 cm KENDİ TESİSİMİZDE', title: 'Branda & Bez Baskı', desc: 'Cephe brandası, mesh, pankart ve bez afiş. Kuşgözü, kaynak ve montaj bizden.' },
+  { href: '/hizmetlerimiz/tabela/', img: '/images/projeler/beko-bereket-totem-1.webp', pos: '50% 40%', alt: 'Beko bayisi Bereket Mobilya önünde Eymen Reklam imalatı kutu harf logolu totem tabela', etiket: 'İMALAT + MONTAJ', title: 'Tabela İmalatı', desc: 'Kutu harf, totem, ışıklı ve çatı tabelası. Keşiften montaja kendi ekibimizle.' },
 ];
 
 const stats = [
@@ -185,22 +189,22 @@ for (const cat of categories) {
   <!-- ========== HERO · ATÖLYE SAHNESİ ========== -->
   <!-- Fotoğraf yerine kodla çizilen, sonsuz akan temsili atölye sahnesi (components/UretimHatti.astro).
        Konumlandırma (Ramazan Bey, 26 Eyl): "komple üretim atölyesi" — baskı, kesim ve montaj kendi atölyemizde.
-       H1 (26 Eyl, Ramazan Bey seçimi): büyük satır "Kurumsal Tabela ve Reklam Üretimi" (baskıcı izlenimi olmasın);
-       alt satır H1'in İÇİNDE kalır — "Tabela imalatı · UV, branda, folyo ve bez baskı" (İstanbul çıkarıldı, Ramazan Bey 26 Eyl; konum title + üst satırda).
+       H1 (29 Ara, baskıyı öne alma; 26 Eyl'deki "Kurumsal Tabela ve Reklam Üretimi" yerine): "Kurumsal Baskı ve Tabela Üretimi";
+       alt satır H1'in İÇİNDE kalır — "Branda, UV, folyo ve bez baskı · Tabela imalatı" (İstanbul çıkarıldı, Ramazan Bey 26 Eyl; konum title + üst satırda).
        Kanıt şeridindeki rakamlar hizmet sayfalarının facility bloklarıyla aynı (uv-baski / bez-baski .json); birini değiştirirsen ikisini de değiştir.
-       Sıra: mobilde başlık → sahne → metin/düğmeler → kanıt şeridi (sahne ilk ekranda görünsün); lg'de başlık | metin, kanıt şeridi, sahne.
+       Sıra: mobilde başlık → metin/düğmeler → sahne → kanıt şeridi (29 Ara: teklif düğmesi sahnenin üstünde); lg'de başlık | metin, kanıt şeridi, sahne.
        H1'de slide-up YOK: opaklık animasyonu H1'i LCP adayı olmaktan çıkarıyordu (mobil Lighthouse NO_LCP). -->
   <section class="relative bg-krem-100 border-b border-krem-200 overflow-hidden" id="hero">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 md:pt-16 pb-10 md:pb-14 grid gap-6 lg:grid-cols-12 lg:gap-x-12 lg:gap-y-9 lg:items-end">
       <div class="lg:col-span-7">
         <p class="slide-up text-eymen-700 text-xs sm:text-sm md:text-base font-semibold tracking-widest mb-3 md:mb-4">PENDİK'TE 2.500 m² KENDİ ÜRETİM TESİSİMİZ · 2000'DEN BERİ</p>
         <h1 class="text-[2rem] leading-[1.15] sm:text-4xl md:text-5xl md:leading-tight lg:text-6xl font-extrabold text-koyu-900">
-          Kurumsal Tabela ve<br/>
-          <span class="text-eymen-600">Reklam Üretimi</span>
-          <span class="block mt-3 md:mt-4 text-lg sm:text-xl md:text-2xl font-semibold text-koyu-600 leading-snug">Tabela imalatı <span class="text-eymen-500" aria-hidden="true">·</span> UV, branda, folyo ve bez baskı</span>
+          Kurumsal Baskı ve<br/>
+          <span class="text-eymen-600">Tabela Üretimi</span>
+          <span class="block mt-3 md:mt-4 text-lg sm:text-xl md:text-2xl font-semibold text-koyu-600 leading-snug">Branda, UV, folyo ve bez baskı <span class="text-eymen-500" aria-hidden="true">·</span> Tabela imalatı</span>
         </h1>
       </div>
-      <div class="order-3 lg:order-2 lg:col-span-5">
+      <div class="order-2 lg:col-span-5">
         <p class="slide-up slide-delay-2 text-lg md:text-xl font-bold text-koyu-900 mb-3">Baskı, kesim ve montaj kendi atölyemizde.</p>
         <p class="slide-up slide-delay-2 text-base md:text-lg text-koyu-600 mb-6">
           Kurumsal projelerinizi Pendik'teki tesisimizde üretiyor, kendi montaj ekibimizle İstanbul'un her yerine teslim ediyoruz. Renk, termin ve kalite kontrolü bizde.
@@ -242,7 +246,7 @@ for (const cat of categories) {
           </div>
         ))}
       </dl>
-      <div class="order-2 lg:order-4 lg:col-span-12 min-w-0">
+      <div class="order-3 lg:order-4 lg:col-span-12 min-w-0">
         <UretimHatti />
       </div>
     </div>
@@ -288,22 +292,6 @@ for (const cat of categories) {
         ))}
       </ul>
       <a href="/referanslarimiz/" class="inline-flex items-center gap-2 mt-6 text-eymen-700 font-semibold hover:text-eymen-800">Tüm referanslar ve yaptığımız işler →</a>
-    </div>
-  </section>
-
-  <!-- ========== STATİK HESAP ARACI ========== -->
-  <section class="py-10 md:py-12 bg-white border-b border-koyu-100" aria-labelledby="statik-hesap-baslik">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-6">
-      <div class="max-w-3xl">
-        <p class="text-eymen-700 text-sm font-semibold tracking-wider mb-2">ÜCRETSİZ HESAP ARACI</p>
-        <h2 id="statik-hesap-baslik" class="text-2xl md:text-3xl font-extrabold text-koyu-900 mb-2">Tabela hesap araçları</h2>
-        <p class="text-koyu-700">Totem tabelanın beton temel ölçüsünü, çift direkli yönlendirme tabelasının rüzgâr dayanımını ve tabelanızın kaç metreden okunduğunu ölçüleri girerek hesaplayın.</p>
-      </div>
-      <div class="flex flex-col sm:flex-row sm:flex-wrap gap-3">
-        <a href="/statik-hesap/" class="inline-flex items-center justify-center gap-2 bg-eymen-500 hover:bg-eymen-600 text-white px-6 py-3 rounded-lg font-bold transition-colors">Totem temel hesabı →</a>
-        <a href="/statik-hesap/yonlendirme/" class="inline-flex items-center justify-center gap-2 border-2 border-koyu-300 hover:border-koyu-900 text-koyu-800 px-6 py-3 rounded-lg font-bold transition-colors">Yönlendirme tabelası hesabı →</a>
-        <a href="/statik-hesap/okunurluk/" class="inline-flex items-center justify-center gap-2 border-2 border-koyu-300 hover:border-koyu-900 text-koyu-800 px-6 py-3 rounded-lg font-bold transition-colors">Kaç metreden okunur? (3B) →</a>
-      </div>
     </div>
   </section>
 
@@ -372,6 +360,22 @@ for (const cat of categories) {
         </div>
       ))}
 
+    </div>
+  </section>
+
+  <!-- ========== STATİK HESAP ARACI ========== -->
+  <section class="py-10 md:py-12 bg-white border-b border-koyu-100" aria-labelledby="statik-hesap-baslik">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-6">
+      <div class="max-w-3xl">
+        <p class="text-eymen-700 text-sm font-semibold tracking-wider mb-2">ÜCRETSİZ HESAP ARACI</p>
+        <h2 id="statik-hesap-baslik" class="text-2xl md:text-3xl font-extrabold text-koyu-900 mb-2">Tabela hesap araçları</h2>
+        <p class="text-koyu-700">Totem tabelanın beton temel ölçüsünü, çift direkli yönlendirme tabelasının rüzgâr dayanımını ve tabelanızın kaç metreden okunduğunu ölçüleri girerek hesaplayın.</p>
+      </div>
+      <div class="flex flex-col sm:flex-row sm:flex-wrap gap-3">
+        <a href="/statik-hesap/" class="inline-flex items-center justify-center gap-2 bg-eymen-500 hover:bg-eymen-600 text-white px-6 py-3 rounded-lg font-bold transition-colors">Totem temel hesabı →</a>
+        <a href="/statik-hesap/yonlendirme/" class="inline-flex items-center justify-center gap-2 border-2 border-koyu-300 hover:border-koyu-900 text-koyu-800 px-6 py-3 rounded-lg font-bold transition-colors">Yönlendirme tabelası hesabı →</a>
+        <a href="/statik-hesap/okunurluk/" class="inline-flex items-center justify-center gap-2 border-2 border-koyu-300 hover:border-koyu-900 text-koyu-800 px-6 py-3 rounded-lg font-bold transition-colors">Kaç metreden okunur? (3B) →</a>
+      </div>
     </div>
   </section>
 
